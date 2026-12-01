@@ -1,6 +1,8 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import { satteri } from '@astrojs/markdown-satteri';
+import { externalLinks } from './src/plugins/external-links.mjs';
 
 const head = [
   { tag: 'link', attrs: { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' } },
@@ -24,6 +26,10 @@ if (process.env.VITE_MEDAMA_SRC) {
 export default defineConfig({
   site: 'https://gander.pl',
   trailingSlash: 'never',
+  markdown: {
+    // Every external Markdown link opens in a new tab; see src/plugins/external-links.mjs.
+    processor: satteri({ hastPlugins: [externalLinks()] }),
+  },
   integrations: [
     starlight({
       title: 'Gander Site',
@@ -126,7 +132,11 @@ export default defineConfig({
             {
               label: 'Open Street Map',
               items: [
-                { label: 'OSM: Cheat Sheet', link: 'https://wiki.openstreetmap.org/wiki/User:GanderPL' },
+                {
+                  label: 'OSM: Cheat Sheet',
+                  link: 'https://wiki.openstreetmap.org/wiki/User:GanderPL',
+                  attrs: { target: '_blank', rel: 'noopener' },
+                },
                 { label: 'JOSM: Install on Linux Mint', link: '/tools/osm/josm/install-on-linux-mint' },
               ],
             },
