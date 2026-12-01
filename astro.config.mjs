@@ -4,6 +4,7 @@ import starlight from '@astrojs/starlight';
 import { satteri } from '@astrojs/markdown-satteri';
 import { externalLinks } from './src/plugins/external-links.mjs';
 import sitemap from '@astrojs/sitemap';
+import starlightLlmsTxt from 'starlight-llms-txt';
 import { readdirSync } from 'node:fs';
 
 // Polish pages that really exist. Starlight renders every other docs page under /pl/ as an
@@ -73,6 +74,9 @@ export default defineConfig({
       ],
       head,
       customCss: ['./src/styles/custom.css'],
+      // Generates /llms.txt, /llms-full.txt and /llms-small.txt from the English pages.
+      // Heading anchor links would otherwise leave "Section titled …" text after every heading.
+      plugins: [starlightLlmsTxt({ customSelectors: { all: ['.sl-anchor-link'] } })],
       components: {
         Head: './src/components/Head.astro',
         PageTitle: './src/components/PageTitle.astro',
