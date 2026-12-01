@@ -1,0 +1,77 @@
+---
+import config from 'virtual:starlight/user-config';
+
+// Flag shown for each locale; the locale label stays as the accessible name.
+const flags: Record<string, string> = { root: '🇺🇸', pl: '🇵🇱' };
+
+const currentLocale = Astro.locals.starlightRoute.locale ?? 'root';
+const localePrefix = /^\/pl(?=\/|$)/;
+const basePath = Astro.url.pathname.replace(localePrefix, '') || '/';
+
+function hrefFor(code: string): string {
+	if (code === 'root') return basePath;
+	return basePath === '/' ? `/${code}` : `/${code}${basePath}`;
+}
+
+const locales = Object.entries(config.locales ?? {}).map(([code, locale]) => ({
+	code,
+	lang: locale!.lang ?? code,
+	label: locale!.label,
+	href: hrefFor(code),
+	current: code === currentLocale,
+}));
+---
+
+{
+	config.isMultilingual && (
+		<nav class="lang-flags sl-flex" aria-label={Astro.locals.t('languageSelect.accessibleLabel')}>
+			{locales.map(({ code, lang, label, href, current }) => (
+				<a
+					href={href}
+					hreflang={lang}
+					lang={lang}
+					title={label}
+					aria-current={current ? 'page' : undefined}
+					data-m:click={`action=language;target=${lang}`}
+				>
+					<span aria-hidden="true">{flags[code] ?? code}</span>
+					<span class="sr-only">{label}</span>
+				</a>
+			))}
+		</nav>
+	)
+}
+
+<style>
+	@layer starlight.core {
+		.lang-flags {
+			gap: 0.25rem;
+			align-items: center;
+		}
+
+		a {
+			display: flex;
+			padding: 0.25rem 0.375rem;
+			border-radius: 0.25rem;
+			font-size: 1.25rem;
+			line-height: 1;
+			text-decoration: none;
+			opacity: 0.55;
+			transition: opacity 0.15s;
+		}
+
+		a:hover,
+		a:focus-visible {
+			opacity: 1;
+		}
+
+		a[aria-current='page'] {
+			opacity: 1;
+			background-color: var(--sl-color-gray-6);
+		}
+
+		:global([data-theme='dark']) a[aria-current='page'] {
+			background-color: var(--sl-color-gray-5);
+		}
+	}
+</style>
