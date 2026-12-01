@@ -17,7 +17,8 @@ const OWN_HOSTS = new Set(['gander.pl', 'www.gander.pl']);
 // Opens every external link in a new tab: Markdown content, raw HTML,
 // components and Starlight's own UI. It runs on each HTML response, so it
 // needs no build step and covers new pages automatically. Absolute links back
-// to gander.pl are left alone, and an existing target attribute wins.
+// to gander.pl are left alone, an existing target attribute wins, and
+// noopener is added to any rel value already present (such as rel="me").
 class ExternalLinkHandler {
     element(element) {
         if (element.hasAttribute('target')) return;
@@ -27,7 +28,10 @@ class ExternalLinkHandler {
             return;
         }
         element.setAttribute('target', '_blank');
-        if (!element.hasAttribute('rel')) element.setAttribute('rel', 'noopener');
+        const rel = element.getAttribute('rel')?.trim() ?? '';
+        if (!rel.split(/\s+/).includes('noopener')) {
+            element.setAttribute('rel', rel ? `${rel} noopener` : 'noopener');
+        }
     }
 }
 
