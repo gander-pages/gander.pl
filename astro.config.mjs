@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import { readFileSync } from 'node:fs';
 
 const head = [
   { tag: 'link', attrs: { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' } },
@@ -8,6 +9,8 @@ const head = [
   { tag: 'link', attrs: { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/favicon-16x16.png' } },
   { tag: 'link', attrs: { rel: 'manifest', href: '/site.webmanifest' } },
   { tag: 'link', attrs: { rel: 'alternate', type: 'application/rss+xml', title: 'Gander Site', href: '/rss.xml' } },
+  // Every external link opens in a new tab; see src/scripts/external-links.js.
+  { tag: 'script', content: readFileSync(new URL('./src/scripts/external-links.js', import.meta.url), 'utf8') },
 ];
 
 if (process.env.VITE_UMAMI_ID && process.env.VITE_UMAMI_SRC) {
