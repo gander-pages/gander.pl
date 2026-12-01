@@ -73,6 +73,7 @@ export default defineConfig({
           items: [
             { label: 'Hype Driven Development', link: '/articles/hype-driven-development' },
             { label: '/.well-known/ in practice', link: '/articles/well-known-uris' },
+            { label: 'Claude Code LSP plugins', link: '/articles/claude-code-lsp-plugins' },
           ],
         },
         {
