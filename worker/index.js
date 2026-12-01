@@ -12,6 +12,25 @@ export default {
     },
 };
 
+const OWN_HOSTS = new Set(['gander.pl', 'www.gander.pl']);
+
+// Opens every external link in a new tab: Markdown content, raw HTML,
+// components and Starlight's own UI. It runs on each HTML response, so it
+// needs no build step and covers new pages automatically. Absolute links back
+// to gander.pl are left alone, and an existing target attribute wins.
+class ExternalLinkHandler {
+    element(element) {
+        if (element.hasAttribute('target')) return;
+        try {
+            if (OWN_HOSTS.has(new URL(element.getAttribute('href')).hostname)) return;
+        } catch {
+            return;
+        }
+        element.setAttribute('target', '_blank');
+        if (!element.hasAttribute('rel')) element.setAttribute('rel', 'noopener');
+    }
+}
+
 class NonceHandler {
     constructor(nonce) {
         this.nonce = nonce;
@@ -31,6 +50,7 @@ async function handleNonceResponse(response) {
 
     return new HTMLRewriter()
         .on('script, style, link[rel="stylesheet"], link[rel="manifest"]', new NonceHandler(nonce))
+        .on('a[href^="http://"], a[href^="https://"]', new ExternalLinkHandler())
         .transform(new Response(response.body, {
             headers: newHeaders,
             status: response.status,
