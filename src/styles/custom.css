@@ -1,17 +1,30 @@
 /*
- * External link indicator for sidebar links that point to another site.
- * The glyph is Starlight's built-in "external" icon, drawn with a mask so it
- * inherits the link color in both themes, on hover and for the current page.
- * It is decorative only, so screen readers do not announce it.
+ * External link indicator for every link that points to another site: page
+ * content, the sidebar and any component. The glyph is Starlight's built-in
+ * "external" icon, drawn with a mask so it inherits the link color in both
+ * themes, on hover and for the current page.
+ *
+ * The icon is skipped for:
+ * - links with the `no-external-icon` class (explicit opt-out),
+ * - links that wrap an image or an SVG icon (tiles, social icons, QR code,
+ *   Starlight's own "Edit page" and pagination links),
+ * - absolute links back to gander.pl itself.
+ *
+ * The alternative text after the slash is read by screen readers, because
+ * every external link opens in a new tab.
  *
  * Keep this file unlayered: it is bundled ahead of Starlight's layer order
  * statement, so an `@layer starlight.core` block here would register that layer
  * first and let `starlight.reset` override it, which breaks core layout rules
  * such as the centered content column.
  */
-nav.sidebar ul.top-level a[href^='http://']::after,
-nav.sidebar ul.top-level a[href^='https://']::after {
-	content: '';
+:is(a[href^='http://'], a[href^='https://']):not(
+		.no-external-icon,
+		:has(img, svg),
+		[href^='https://gander.pl'],
+		[href^='https://www.gander.pl']
+	)::after {
+	content: '' / ' (opens in a new tab)';
 	display: inline-block;
 	inline-size: 0.85em;
 	block-size: 0.85em;
