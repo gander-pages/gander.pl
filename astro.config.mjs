@@ -1,6 +1,8 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import { satteri } from '@astrojs/markdown-satteri';
+import { externalLinks } from './src/plugins/external-links.mjs';
 
 const head = [
   { tag: 'link', attrs: { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' } },
@@ -24,6 +26,11 @@ if (process.env.VITE_MEDAMA_SRC) {
 export default defineConfig({
   site: 'https://gander.pl',
   trailingSlash: 'never',
+  markdown: {
+    // External Markdown links get target="_blank" at build time (also in astro dev);
+    // the Worker covers every other link in production. See src/plugins/external-links.mjs.
+    processor: satteri({ hastPlugins: [externalLinks()] }),
+  },
   integrations: [
     starlight({
       title: 'Gander Site',
