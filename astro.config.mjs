@@ -1,6 +1,12 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import { unified } from '@astrojs/markdown-remark';
+import rehypeExternalLinks from 'rehype-external-links';
+
+/** External means absolute http(s) URLs that do not point back to gander.pl. */
+const isExternalHref = (element) =>
+  /^https?:\/\/(?!(?:www\.)?gander\.pl(?:[/:?#]|$))/i.test(String(element.properties?.href ?? ''));
 
 const head = [
   { tag: 'link', attrs: { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' } },
@@ -24,6 +30,13 @@ if (process.env.VITE_MEDAMA_SRC) {
 export default defineConfig({
   site: 'https://gander.pl',
   trailingSlash: 'never',
+  markdown: {
+    // Every external [text](https://…) link opens in a new tab. Inline raw HTML anchors
+    // stay raw nodes in this pipeline, so they still need their own target attribute.
+    processor: unified({
+      rehypePlugins: [[rehypeExternalLinks, { target: '_blank', rel: ['noopener'], test: isExternalHref }]],
+    }),
+  },
   integrations: [
     starlight({
       title: 'Gander Site',
@@ -126,7 +139,11 @@ export default defineConfig({
             {
               label: 'Open Street Map',
               items: [
-                { label: 'OSM: Cheat Sheet', link: 'https://wiki.openstreetmap.org/wiki/User:GanderPL' },
+                {
+                  label: 'OSM: Cheat Sheet',
+                  link: 'https://wiki.openstreetmap.org/wiki/User:GanderPL',
+                  attrs: { target: '_blank', rel: 'noopener' },
+                },
                 { label: 'JOSM: Install on Linux Mint', link: '/tools/osm/josm/install-on-linux-mint' },
               ],
             },
