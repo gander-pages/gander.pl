@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2024-03-28T21:52:37+01:00
 title: "PhpStorm: LightEdit"
+description: "Plik .desktop, który dodaje w Linuksie tryb LightEdit PhpStorma jako osobną aplikację."
 topic: jetbrains
 tags: [ JetBrains, PhpStorm, LightEdit ]
 ---

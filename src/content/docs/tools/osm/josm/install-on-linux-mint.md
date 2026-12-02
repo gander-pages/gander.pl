@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2023-11-09T13:08:41+01:00
 title: "JOSM: Install on Linux Mint"
+description: "Installing the JOSM editor on Linux Mint from the official APT repository, in the tested or development version."
 topic: osm
 tags: [ JOSM, Linux Mint, Install ]
 ---

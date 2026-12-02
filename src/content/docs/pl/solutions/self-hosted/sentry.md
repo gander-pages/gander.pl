@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2024-11-25T22:08:36+01:00
 title: "Sentry: instalacja, kopia zapasowa i ponowna instalacja"
+description: "Self-hosted Sentry 24.x: wymagania serwera, kopia zapasowa konfiguracji i ustawień, instalacja i przywracanie."
 topic: self-hosted
 tags: [ sentry, self-hosted, install, reinstall, import, export ]
 outline: [ 2, 3 ]

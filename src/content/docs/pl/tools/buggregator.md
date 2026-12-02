@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2024-03-28T11:39:15+01:00
 title: "Buggregator: serwer do debugowania PHP"
+description: "Uruchomienie Buggregatora w Docker Compose i podłączenie do niego Symfony Mailera, Dump Servera i Monologa."
 topic: php
 tags: [ buggregator ]
 ---

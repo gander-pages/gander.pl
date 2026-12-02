@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2024-03-28T11:39:15+01:00
 title: "Buggregator: PHP Debugging Server"
+description: "Running Buggregator with Docker Compose and connecting the Symfony Mailer, Dump Server and Monolog to it."
 topic: php
 tags: [ buggregator ]
 ---

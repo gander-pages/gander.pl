@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2024-03-28T11:56:26+01:00
 title: "Pimcore: Tinkerwell Driver"
+description: "A custom Tinkerwell driver for Pimcore, with the Docker Compose and service configuration it may need."
 topic: pimcore
 tags: [ Pimcore, Tinkerwell, Custom, Driver ]
 ---

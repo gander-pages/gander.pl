@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2024-11-25T21:48:28+01:00
 title: "Sentry: Feature Flags"
+description: "Lists of permanent and temporary Early Adopter feature flags in self-hosted Sentry, with links to the source code."
 topic: self-hosted
 tags: [ sentry, self-hosted, early features ]
 outline: [ 2, 3 ]

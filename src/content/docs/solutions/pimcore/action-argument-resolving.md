@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2023-10-26T18:20:32+02:00
 title: "Pimcore: Action Argument Resolving"
+description: "Migrating from ParamConverter to MapEntity and DataObjectParam to fetch unpublished objects between Pimcore 10 and 11."
 topic: pimcore
 subtitle: "Migration from ParamConverter to MapEntity"
 tags: [ Pimcore, ParamConverter, MapEntity, DataObjectParam, Symfony, Symfony 6.2 ]

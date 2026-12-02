@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2023-11-09T21:40:02+01:00
 title: "Pimcore: zarządzanie przepływami pracy (Workflow Management)"
+description: "Nadpisywanie uprawnień Pimcore dla miejsc (places) w workflow, z warunkami i listą dostępnych akcji."
 topic: pimcore
 tags: [ Pimcore, Workflow ]
 ---

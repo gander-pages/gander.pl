@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2024-03-28T11:56:26+01:00
 title: "Pimcore: sterownik Tinkerwell"
+description: "Własny sterownik Tinkerwell dla Pimcore wraz z konfiguracją usług i Docker Compose, która może być potrzebna."
 topic: pimcore
 tags: [ Pimcore, Tinkerwell, Custom, Driver ]
 ---

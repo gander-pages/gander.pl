@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2026-10-23T08:45:00+02:00
 title: "No Man's Sky: kalkulator fregat"
+description: "Interaktywny kalkulator opłacalności fregat w No Man's Sky, wygodny także na telefonie."
 topic: games
 tags: [nms, no mans sky, frigate, calc, calculator, fleet, game, mobile]
 ---

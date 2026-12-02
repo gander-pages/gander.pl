@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2023-08-05T18:07:21+02:00
 title: "Fluentd: Docker Compose"
+description: "A working Docker Compose setup for Fluentd, Elasticsearch and Kibana that collects Apache access logs."
 topic: self-hosted
 tags: [Fluentd, Docker, Compose, Elastic, Search, Elasticsearch, Kibana, Logs]
 ---
