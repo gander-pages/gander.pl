@@ -1,5 +1,5 @@
 ---
-lastUpdated: 2026-12-02T13:00:00+01:00
+lastUpdated: 2026-12-02T13:15:00+01:00
 title: Wtyczki LSP do Claude Code, które same się nie instalują
 description: Dlaczego wtyczki LSP z oficjalnego marketplace'u Claude Code nie działają po instalacji i jak zainstalować brakujące serwery językowe w Linuksie.
 topic: linux
@@ -70,15 +70,25 @@ Wtyczka uruchamia `pyright-langserver --stdio` dla plików `.py` i `.pyi`. Ten p
 bun install -g pyright
 ```
 
-### Sprawdzenie
+### Wskazanie Claude Code, gdzie są serwery
 
-Pakiety zainstalowane globalnie przez Buna trafiają do `~/.bun/bin`, więc ten katalog musi być w `PATH`. Najprościej sprawdzić to przed ponownym uruchomieniem Claude Code:
+Pakiety zainstalowane globalnie przez Buna trafiają do `~/.bun/bin`. Jeśli Claude Code nie widzi tego katalogu w swoim `PATH`, zgłasza błąd „wasn't found”, mimo że serwer jest zainstalowany. Ustaw `PATH` w bloku `env` w pliku `~/.claude/settings.json`:
 
-```bash
-which intelephense
+```json
+{
+  "env": {
+    "PATH": "/home/ty/.bun/bin:/usr/local/bin:/usr/bin:/bin"
+  }
+}
 ```
 
-Po zainstalowaniu zależności i ponownym uruchomieniu Claude Code wtyczki zaczęły u mnie działać.
+Claude Code nie rozwija zmiennych w wartościach `env`, więc `$HOME`, `$PATH` i `~` zostają dosłownym tekstem. Do tego wartość zastępuje `PATH` z powłoki, zamiast go rozszerzać. Użyj ścieżek absolutnych i dopisz katalogi systemowe. Gotową wartość wypisze polecenie:
+
+```bash
+echo "$HOME/.bun/bin:$PATH"
+```
+
+Po ponownym uruchomieniu Claude Code wtyczki zaczęły u mnie działać.
 
 ## Wszystkie wtyczki LSP
 
