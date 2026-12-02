@@ -1,5 +1,5 @@
 ---
-lastUpdated: 2026-12-01T08:10:00+01:00
+lastUpdated: 2026-12-02T13:00:00+01:00
 title: Claude Code LSP plugins that don't install themselves
 description: Why LSP plugins from the official Claude Code marketplace don't work after installation, and how to install the missing language servers on Linux.
 topic: linux
@@ -34,11 +34,21 @@ The READMEs install with `npm install -g` or `yarn global add` (Pyright also wit
 
 ### TypeScript and JavaScript: `typescript-lsp`
 
-The plugin runs `typescript-language-server --stdio` for `.ts`, `.tsx`, `.js`, `.jsx`, `.mts`, `.cts`, `.mjs` and `.cjs` files. The server also needs the `typescript` package itself. Source: [README](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/typescript-lsp/README.md).
+The plugin runs `typescript-language-server --stdio` for `.ts`, `.tsx`, `.js`, `.jsx`, `.mts`, `.cts`, `.mjs` and `.cjs` files. The server also needs the `typescript` package itself, and it has to be TypeScript 6 or older. Source: [README](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/typescript-lsp/README.md).
 
 ```bash
-bun install -g typescript-language-server typescript
+bun install -g typescript-language-server typescript@6
 ```
+
+The README installs plain `typescript`, which today means TypeScript 7. That version doesn't work with `typescript-language-server`. TypeScript 7 is the native port of the compiler and no longer ships `tsserver.js`, the component the server talks to. If a project has TypeScript 7 in its `node_modules`, the server falls back to the global `typescript`. When that one is also version 7, it gives up:
+
+```text
+plugin:typescript-lsp:typescript
+✘ Request initialize failed with message: The TypeScript of the workspace (TypeScript 7.0.2 at "…/node_modules/typescript/lib") provides no tsserver.js.
+  No other valid TypeScript installation was found. Exiting.
+```
+
+A global TypeScript 6 is enough for the fallback to succeed, and the project can keep TypeScript 7. If you already installed version 7 globally, `bun install -g typescript@6` replaces it.
 
 ### PHP: `php-lsp`
 

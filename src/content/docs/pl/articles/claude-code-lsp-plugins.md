@@ -1,5 +1,5 @@
 ---
-lastUpdated: 2026-12-01T08:10:00+01:00
+lastUpdated: 2026-12-02T13:00:00+01:00
 title: Wtyczki LSP do Claude Code, które same się nie instalują
 description: Dlaczego wtyczki LSP z oficjalnego marketplace'u Claude Code nie działają po instalacji i jak zainstalować brakujące serwery językowe w Linuksie.
 topic: linux
@@ -34,11 +34,21 @@ Pliki README instalują zależności przez `npm install -g` lub `yarn global add
 
 ### TypeScript i JavaScript: `typescript-lsp`
 
-Wtyczka uruchamia `typescript-language-server --stdio` dla plików `.ts`, `.tsx`, `.js`, `.jsx`, `.mts`, `.cts`, `.mjs` i `.cjs`. Serwer potrzebuje też samego pakietu `typescript`. Źródło: [README](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/typescript-lsp/README.md).
+Wtyczka uruchamia `typescript-language-server --stdio` dla plików `.ts`, `.tsx`, `.js`, `.jsx`, `.mts`, `.cts`, `.mjs` i `.cjs`. Serwer potrzebuje też samego pakietu `typescript`, i to w wersji 6 lub starszej. Źródło: [README](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/typescript-lsp/README.md).
 
 ```bash
-bun install -g typescript-language-server typescript
+bun install -g typescript-language-server typescript@6
 ```
+
+README instaluje zwykły `typescript`, a to dziś oznacza TypeScript 7. Ta wersja nie działa z `typescript-language-server`. TypeScript 7 to natywny port kompilatora i nie zawiera już `tsserver.js`, czyli komponentu, z którym rozmawia serwer. Jeśli projekt ma TypeScript 7 w `node_modules`, serwer sięga po globalny `typescript`. Gdy ten też jest w wersji 7, poddaje się:
+
+```text
+plugin:typescript-lsp:typescript
+✘ Request initialize failed with message: The TypeScript of the workspace (TypeScript 7.0.2 at "…/node_modules/typescript/lib") provides no tsserver.js.
+  No other valid TypeScript installation was found. Exiting.
+```
+
+Wystarczy globalny TypeScript 6, a projekt może dalej używać TypeScriptu 7. Jeśli wersja 7 jest już zainstalowana globalnie, `bun install -g typescript@6` ją zastąpi.
 
 ### PHP: `php-lsp`
 
