@@ -22,34 +22,29 @@ import blueskyQr from '../assets/bluesky-qr.png';
 	<span>Follow @gander.pl on Bluesky</span>
 </a>
 
-<aside class="cookie-notice" aria-label={Astro.locals.t('cookieNotice.label')}>
-	<p>{Astro.locals.t('cookieNotice.text')}</p>
+<aside class="privacy-notice" aria-label={Astro.locals.t('privacyNotice.label')}>
+	<p>{Astro.locals.t('privacyNotice.text')}</p>
 </aside>
 
 <style>
 	@layer starlight.core {
 		:global(body) {
 			/* Keep the footer content scrollable above the fixed notice bar. */
-			padding-bottom: var(--cookie-notice-height);
+			padding-bottom: var(--privacy-notice-height);
 		}
 
 		:global(:root) {
-			--cookie-notice-height: 3.625rem;
+			/* Two lines on the narrowest phones, one line everywhere else. */
+			--privacy-notice-height: 2.625rem;
 		}
 
-		@media (min-width: 26.25rem) {
+		@media (min-width: 22.5rem) {
 			:global(:root) {
-				--cookie-notice-height: 2.625rem;
+				--privacy-notice-height: 1.625rem;
 			}
 		}
 
-		@media (min-width: 70rem) {
-			:global(:root) {
-				--cookie-notice-height: 1.625rem;
-			}
-		}
-
-		.cookie-notice {
+		.privacy-notice {
 			position: fixed;
 			inset-inline: 0;
 			bottom: 0;
@@ -57,7 +52,7 @@ import blueskyQr from '../assets/bluesky-qr.png';
 			display: flex;
 			align-items: center;
 			justify-content: center;
-			min-height: var(--cookie-notice-height);
+			min-height: var(--privacy-notice-height);
 			padding: 0.25rem 0.75rem;
 			/* Same light palette in both themes; #166534 on #f3eefc has a contrast ratio of about 6.3:1 (WCAG AA). */
 			background-color: #f3eefc;
@@ -70,7 +65,7 @@ import blueskyQr from '../assets/bluesky-qr.png';
 
 		@media (min-width: 50rem) {
 			/* The main pane is its own stacking context, so keep the bar beside the desktop sidebar, not under it. */
-			:global([data-has-sidebar]) .cookie-notice {
+			:global([data-has-sidebar]) .privacy-notice {
 				inset-inline-start: var(--sl-sidebar-width);
 			}
 		}
@@ -97,7 +92,7 @@ import blueskyQr from '../assets/bluesky-qr.png';
 			block-size: auto;
 		}
 
-				.cookie-notice p {
+		.privacy-notice p {
 			margin: 0;
 		}
 	}
