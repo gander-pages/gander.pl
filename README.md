@@ -17,6 +17,16 @@ npm run dev
 | `npm run build`   | Build the site for production      |
 | `npm run preview` | Serve the production build locally |
 
+## Feeds
+
+| Format        | English      | Polish          |
+|---------------|--------------|-----------------|
+| RSS 2.0       | `/rss.xml`   | `/pl/rss.xml`   |
+| Atom 1.0      | `/atom.xml`  | `/pl/atom.xml`  |
+| JSON Feed 1.1 | `/feed.json` | `/pl/feed.json` |
+
+Every article under `articles/`, `solutions/` and `tools/` needs a `description`, otherwise the build fails.
+
 ## License
 
 [MIT](LICENSE)

@@ -1,8 +1,11 @@
 ---
 import config from 'virtual:starlight/user-config';
 import { Icon } from '@astrojs/starlight/components';
+import { feedPaths } from '../feeds';
 
-const links = config.social || [];
+// The RSS link follows the page language.
+const { rss } = feedPaths(Astro.locals.starlightRoute.locale);
+const links = (config.social || []).map((link) => (link.icon === 'rss' ? { ...link, href: rss } : link));
 ---
 
 {
