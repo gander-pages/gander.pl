@@ -34,7 +34,7 @@ export const collections = {
     i18n: defineCollection({
         loader: i18nLoader(),
         schema: i18nSchema({
-            extend: z.object({ 'cookieNotice.label': z.string(), 'cookieNotice.text': z.string() }).partial(),
+            extend: z.object({ 'privacyNotice.label': z.string(), 'privacyNotice.text': z.string() }).partial(),
         }),
     }),
 };
