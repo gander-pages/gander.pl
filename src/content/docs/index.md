@@ -8,17 +8,19 @@ lastUpdated: false
 editUrl: false
 ---
 
-Solutions to problems I've run into at work and in hobby projects: Symfony, Pimcore, Vue, JetBrains IDEs, DevOps, Linux (Mint) and Windows. Use the search (press `/` or `Ctrl+K`) or browse the sidebar.
-
 ## 👋 About me
 
-I'm a **PHP developer** with over twenty years of experience, online since 2005 as **gander**. What began as a hobby in the PHP-Fusion community grew into websites, online shops, integrations and data import systems, built mostly with <a href="https://symfony.com/">Symfony</a> and <a href="https://getlaminas.org/">Zend</a>.
+I'm a **PHP developer** with more than twenty years of experience, known online as **gander** since 2005. It started as a hobby in the PHP-Fusion community and grew into websites, online shops, integrations and data import systems, built mostly with <a href="https://symfony.com/">Symfony</a> and <a href="https://getlaminas.org/">Zend</a>.
 
-🤝 I care about **peer code review**, **automated quality checks in CI/CD**, **dependency security** and a Docker setup that gets a new person running quickly. I'd rather fix legacy code than abandon it.
+🤝 I value **peer code review**, **automated quality checks in CI/CD**, **dependency security** and a Docker setup that gets a new person working quickly. I'd rather fix legacy code than abandon it.
 
-🚀 Beyond PHP, I build TypeScript tools and apps on <a href="https://workers.cloudflare.com/">Cloudflare Workers</a>, and I treat <a href="https://claude.com/product/claude-code">Claude Code</a> and LLMs like colleagues who need clear rules.
+🚀 Beyond PHP, I write TypeScript tools and apps that run on <a href="https://workers.cloudflare.com/">Cloudflare Workers</a>. I work with <a href="https://claude.com/product/claude-code">Claude Code</a> and LLMs the way I work with colleagues: with clear rules.
 
 🗺️ I've been contributing to <a href="https://www.openstreetmap.org/">OpenStreetMap</a> since 2021: I keep the map up to date and build AI-powered software that makes mapping easier.
+
+## 📝 About this site
+
+I started this site as a place to write down important notes and solutions to problems I've run into with all sorts of things: at work, in hobby projects and in everyday computer use. Topics include Symfony, Pimcore, Vue, JetBrains IDEs, DevOps, Linux (Mint) and Windows. Use the search (press `/` or `Ctrl+K`) or browse the sidebar.
 
 ## Popular projects
 

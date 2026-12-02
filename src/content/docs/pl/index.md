@@ -8,17 +8,19 @@ lastUpdated: false
 editUrl: false
 ---
 
-Rozwiązania problemów, na które trafiłem w pracy i w projektach hobbystycznych: Symfony, Pimcore, Vue, IDE JetBrains, DevOps, Linux (Mint) i Windows. Skorzystaj z wyszukiwarki (naciśnij `/` lub `Ctrl+K`) albo przeglądaj menu boczne.
-
 ## 👋 O mnie
 
-Jestem **programistą PHP** z ponad dwudziestoletnim doświadczeniem, w sieci od 2005 roku jako **gander**. To, co zaczęło się jako hobby w społeczności PHP-Fusion, przerodziło się w strony internetowe, sklepy internetowe, integracje i systemy importu danych, budowane głównie na <a href="https://symfony.com/" target="_blank" rel="noopener">Symfony</a> i <a href="https://getlaminas.org/" target="_blank" rel="noopener">Zend</a>.
+Jestem **programistą PHP** z ponad dwudziestoletnim doświadczeniem, a w sieci od 2005 roku występuję jako **gander**. Zaczęło się od hobby w społeczności PHP-Fusion, a skończyło na stronach internetowych, sklepach, integracjach i systemach importu danych, budowanych głównie na <a href="https://symfony.com/" target="_blank" rel="noopener">Symfony</a> i <a href="https://getlaminas.org/" target="_blank" rel="noopener">Zend</a>.
 
-🤝 Zależy mi na **wzajemnym code review**, **automatycznych kontrolach jakości w CI/CD**, **bezpieczeństwie zależności** i środowisku Docker, w którym nowa osoba szybko zaczyna pracę. Wolę naprawiać stary kod niż go porzucać.
+🤝 Cenię **wzajemne code review**, **automatyczne kontrole jakości w CI/CD**, **bezpieczeństwo zależności** i środowisko Docker, w którym nowa osoba szybko zaczyna pracę. Wolę naprawiać stary kod, niż go porzucać.
 
-🚀 Poza PHP tworzę narzędzia i aplikacje w TypeScripcie na <a href="https://workers.cloudflare.com/" target="_blank" rel="noopener">Cloudflare Workers</a>, a <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> i modele LLM traktuję jak współpracowników, którzy potrzebują jasnych zasad.
+🚀 Poza PHP piszę narzędzia i aplikacje w TypeScripcie działające na <a href="https://workers.cloudflare.com/" target="_blank" rel="noopener">Cloudflare Workers</a>. Z <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> i modelami LLM pracuję jak ze współpracownikami: na jasnych zasadach.
 
 🗺️ Od 2021 roku współtworzę <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a>: aktualizuję mapę i buduję oprogramowanie oparte na AI, które ułatwia mapowanie.
+
+## 📝 O tej stronie
+
+Ta strona powstała jako miejsce, w którym spisuję istotne notatki i rozwiązania problemów, na które trafiłem z różnymi rzeczami: w pracy, w projektach hobbystycznych i przy codziennym korzystaniu z komputera. Znajdziesz tu m.in. Symfony, Pimcore, Vue, IDE JetBrains, DevOps, Linuksa (Mint) i Windows. Skorzystaj z wyszukiwarki (naciśnij `/` lub `Ctrl+K`) albo przeglądaj menu boczne.
 
 ## Popularne projekty
 
