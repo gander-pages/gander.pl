@@ -3,6 +3,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import { satteri } from '@astrojs/markdown-satteri';
 import { externalLinks } from './src/plugins/external-links.mjs';
+import { externalInlineScripts } from './src/integrations/external-inline-scripts.mjs';
 import sitemap from '@astrojs/sitemap';
 import starlightLlmsTxt from 'starlight-llms-txt';
 import { readdirSync } from 'node:fs';
@@ -41,6 +42,10 @@ export default defineConfig({
     // External Markdown links get target="_blank" at build time (also in astro dev);
     // the Worker covers every other link in production. See src/plugins/external-links.mjs.
     processor: satteri({ hastPlugins: [externalLinks()] }),
+  },
+  vite: {
+    // Never inline small hoisted scripts into the HTML; they become /_astro/*.js files instead.
+    build: { assetsInlineLimit: 0 },
   },
   integrations: [
     // Own sitemap instead of Starlight's built-in one, to filter out the fallback pages.
@@ -217,5 +222,7 @@ export default defineConfig({
         },
       ],
     }),
+    // Last, so it sees the final HTML: moves the remaining inline scripts (Starlight's) into files.
+    externalInlineScripts(),
   ],
 });
