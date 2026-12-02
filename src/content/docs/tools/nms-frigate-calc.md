@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2026-10-23T08:45:00+02:00
 title: "No Man's Sky: Frigate Calc"
+description: "An interactive calculator that rates how profitable a frigate is in No Man's Sky, usable on a phone."
 topic: games
 tags: [nms, no mans sky, frigate, calc, calculator, fleet, game, mobile]
 ---

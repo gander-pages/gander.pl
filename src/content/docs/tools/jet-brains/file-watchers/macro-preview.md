@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2023-08-05T18:07:56+02:00
 title: "JetBrains: File Watchers"
+description: "A File Watcher that prints the values of JetBrains IDE path macros, with example output."
 topic: jetbrains
 subtitle: Macro Preview
 tags: [ JetBrains, File Watcher, Preview, Argument, Macro ]

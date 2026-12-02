@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2023-08-10T15:11:46+02:00
 title: "JetBrains: File Watchers"
+description: "Making Node.js installed with nvm work in JetBrains File Watchers by using the current version symlink."
 topic: jetbrains
 subtitle: Using NVM
 tags: [ JetBrains, File Watcher, NVM ]

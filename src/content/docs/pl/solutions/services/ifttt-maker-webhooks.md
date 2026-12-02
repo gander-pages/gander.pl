@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2023-05-01T12:33:48+02:00
 title: "IFTTT: Maker Webhooks"
+description: "Które połączenia wyzwalacza i formatu żądania w IFTTT Maker Webhooks działają, a które zwracają puste składniki."
 topic: services
 tags: [IFTTT, Maker, Webhooks, JSON, payload, value1, value2, value3, JsonPayload]
 ---

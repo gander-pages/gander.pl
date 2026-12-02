@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2024-11-25T22:08:36+01:00
 title: "Sentry: Install, Backup and Re-Install"
+description: "Self-hosted Sentry 24.x: server requirements, backing up configuration and settings, installing and restoring them."
 topic: self-hosted
 tags: [ sentry, self-hosted, install, reinstall, import, export ]
 outline: [ 2, 3 ]

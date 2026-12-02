@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2023-08-05T18:07:56+02:00
 title: "JetBrains: File Watchers"
+description: "File Watcher, który wypisuje wartości makr ścieżek w IDE JetBrains, wraz z przykładowym wynikiem."
 topic: jetbrains
 subtitle: Podgląd makr
 tags: [ JetBrains, File Watcher, Preview, Argument, Macro ]

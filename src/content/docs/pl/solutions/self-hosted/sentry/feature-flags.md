@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2024-11-25T21:48:28+01:00
 title: "Sentry: flagi funkcji (Feature Flags)"
+description: "Listy stałych i tymczasowych (Early Adopter) flag funkcji w self-hosted Sentry, z odnośnikami do kodu źródłowego."
 topic: self-hosted
 tags: [ sentry, self-hosted, early features ]
 outline: [ 2, 3 ]

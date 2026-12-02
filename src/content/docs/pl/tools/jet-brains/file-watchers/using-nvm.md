@@ -1,6 +1,7 @@
 ---
 lastUpdated: 2023-08-10T15:11:46+02:00
 title: "JetBrains: File Watchers"
+description: "Jak sprawić, by Node.js zainstalowany przez nvm działał w File Watchers w IDE JetBrains, dzięki dowiązaniu current."
 topic: jetbrains
 subtitle: Używanie NVM
 tags: [ JetBrains, File Watcher, NVM ]
