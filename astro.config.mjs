@@ -82,6 +82,7 @@ export default defineConfig({
         PageTitle: './src/components/PageTitle.astro',
         SocialIcons: './src/components/SocialIcons.astro',
         Footer: './src/components/Footer.astro',
+        Sidebar: './src/components/Sidebar.astro',
         LanguageSelect: './src/components/LanguageSelect.astro',
       },
       sidebar: [

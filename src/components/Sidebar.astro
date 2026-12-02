@@ -1,0 +1,30 @@
+---
+import MobileMenuFooter from 'virtual:starlight/components/MobileMenuFooter';
+import SidebarPersister from '@astrojs/starlight/components/SidebarPersister.astro';
+import SidebarSublist from '@astrojs/starlight/components/SidebarSublist.astro';
+
+const { sidebar } = Astro.locals.starlightRoute;
+---
+
+<!--
+	Same as Starlight's default Sidebar, but the mobile preferences (social icons,
+	theme and language pickers) come before the navigation instead of after it,
+	so they are visible as soon as the mobile menu opens. Desktop is unchanged.
+-->
+<div class="mobile-menu-header md:sl-hidden"><MobileMenuFooter /></div>
+
+<SidebarPersister><SidebarSublist sublist={sidebar} /></SidebarPersister>
+
+<style>
+	@layer starlight.core {
+		.mobile-menu-header {
+			margin-bottom: 1rem;
+		}
+
+		/* The preferences row sits above the list now, so the divider goes below it. */
+		.mobile-menu-header :global(.mobile-preferences) {
+			border-top: none;
+			border-bottom: 1px solid var(--sl-color-gray-6);
+		}
+	}
+</style>
