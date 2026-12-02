@@ -1,5 +1,5 @@
 ---
-lastUpdated: 2026-12-02T13:00:00+01:00
+lastUpdated: 2026-12-02T13:15:00+01:00
 title: Claude Code LSP plugins that don't install themselves
 description: Why LSP plugins from the official Claude Code marketplace don't work after installation, and how to install the missing language servers on Linux.
 topic: linux
@@ -70,15 +70,25 @@ The plugin runs `pyright-langserver --stdio` for `.py` and `.pyi` files. That ex
 bun install -g pyright
 ```
 
-### Checking
+### Telling Claude Code where the servers are
 
-Packages installed globally with Bun go to `~/.bun/bin`, so that directory has to be on the `PATH`. The easiest way is to check it before restarting Claude Code:
+Packages installed globally with Bun go to `~/.bun/bin`. If Claude Code doesn't see that directory on its `PATH`, it reports the "wasn't found" error even though the server is installed. Set `PATH` in the `env` block of `~/.claude/settings.json`:
 
-```bash
-which intelephense
+```json
+{
+  "env": {
+    "PATH": "/home/you/.bun/bin:/usr/local/bin:/usr/bin:/bin"
+  }
+}
 ```
 
-After installing the dependencies and restarting Claude Code, the plugins started working for me.
+Claude Code doesn't expand variables in `env` values, so `$HOME`, `$PATH` and `~` stay literal text. The value also replaces your shell's `PATH` instead of extending it. Use absolute paths and include the system directories. To get a ready value, run:
+
+```bash
+echo "$HOME/.bun/bin:$PATH"
+```
+
+After restarting Claude Code, the plugins started working for me.
 
 ## All LSP plugins
 
