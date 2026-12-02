@@ -8,7 +8,7 @@ lastUpdated: false
 editUrl: false
 ---
 
-Rozwiązania problemów, na które trafiłem w pracy i w projektach hobbystycznych: Symfony, Pimcore, Vue, IDE JetBrains, DevOps, Linux (Mint) i Windows. Skorzystaj z wyszukiwarki (naciśnij `/` lub `Ctrl+K`) albo przeglądaj menu boczne. Artykuły są na razie po angielsku.
+Rozwiązania problemów, na które trafiłem w pracy i w projektach hobbystycznych: Symfony, Pimcore, Vue, IDE JetBrains, DevOps, Linux (Mint) i Windows. Skorzystaj z wyszukiwarki (naciśnij `/` lub `Ctrl+K`) albo przeglądaj menu boczne.
 
 ## 👋 O mnie
 
