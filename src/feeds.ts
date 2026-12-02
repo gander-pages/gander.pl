@@ -5,6 +5,9 @@ import { Feed } from 'feed';
 // Only the maintained article sections go into the feeds; legacy root pages are under content review.
 const ARTICLE_SECTIONS = ['articles/', 'solutions/', 'tools/'];
 
+// Absolute path, so the build does not run whatever `git` comes first on PATH.
+const GIT = '/usr/bin/git';
+
 const TITLE = 'Gander Site';
 const DESCRIPTIONS = { en: 'Code solutions, tips and tricks.', pl: 'Rozwiązania w kodzie, porady i triki.' };
 
@@ -26,7 +29,7 @@ export function feedPaths(lang?: string) {
 function getPubDate({ filePath, data }: CollectionEntry<'docs'>): Date | undefined {
     if (filePath) {
         try {
-            const dates = execFileSync('git', ['log', '--follow', '--diff-filter=A', '--format=%aI', '--', filePath], {
+            const dates = execFileSync(GIT, ['log', '--follow', '--diff-filter=A', '--format=%aI', '--', filePath], {
                 encoding: 'utf8',
                 stdio: ['ignore', 'pipe', 'ignore'],
             }).trim().split('\n').filter(Boolean);
@@ -70,7 +73,7 @@ export async function getFeed(lang: string | undefined, site: URL) {
 }
 
 // Atom text from `feed` is typed as HTML.
-const escapeHtml = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const escapeHtml = (text: string) => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
 
 /** RSS 2.0 or Atom 1.0 document. */
 export async function xmlFeed(format: 'rss' | 'atom', lang: string | undefined, site: URL) {
