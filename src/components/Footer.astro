@@ -1,13 +1,8 @@
 ---
 import Default from '@astrojs/starlight/components/Footer.astro';
-import BlueskyQr from './BlueskyQr.astro';
 ---
 
 <Default />
-
-<div class="footer-qr">
-	<BlueskyQr />
-</div>
 
 <aside class="privacy-notice" aria-label={Astro.locals.t('privacyNotice.label')}>
 	<p>{Astro.locals.t('privacyNotice.text')}</p>
@@ -54,17 +49,6 @@ import BlueskyQr from './BlueskyQr.astro';
 			/* The main pane is its own stacking context, so keep the bar beside the desktop sidebar, not under it. */
 			:global([data-has-sidebar]) .privacy-notice {
 				inset-inline-start: var(--sl-sidebar-width);
-			}
-		}
-
-		.footer-qr {
-			margin-top: 2.5rem;
-		}
-
-		@media (min-width: 72rem) {
-			/* Shown in the right column instead, see PageSidebar.astro. */
-			:global([data-has-toc]) .footer-qr {
-				display: none;
 			}
 		}
 
