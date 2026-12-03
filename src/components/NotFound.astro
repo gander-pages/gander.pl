@@ -4,32 +4,25 @@ import { getCollection } from 'astro:content';
 // A prop, not Astro.locals.starlightRoute: llms.txt renders this page outside Starlight.
 const { locale } = Astro.props;
 const prefix = locale ? `${locale}/` : '';
-const text = locale === 'pl'
-	? { label: 'Szukaj strony', none: 'Nic nie pasuje. Zajrzyj do menu po lewej.', archived: 'archiwum' }
-	: { label: 'Find a page', none: 'Nothing matches. Try the menu on the left.', archived: 'archived' };
-
 // Every page of this language; the script below ranks them against the requested address.
 const pages = (await getCollection('docs'))
 	.filter(({ id, data }) => !data.draft && !/(^|\/)(404|index)$/.test(id) && (locale ? id.startsWith(prefix) : !id.startsWith('pl/')))
 	.map(({ id, data, body }) => ({
 		url: `/${id}`,
 		title: data.title,
+		summary: data.description,
 		name: `${id.slice(prefix.length)} ${data.title}`,
 		more: [data.description, ...(data.tags ?? []), ...((body ?? '').match(/^#{2,4} .+$/gm) ?? [])].join(' '),
 		archived: Boolean(data.archived),
 	}));
 ---
 
-<not-found data-pages={JSON.stringify(pages)} data-none={text.none} data-archived={text.archived}>
-	<label>
-		{text.label}
-		<input type="search" autocomplete="off" />
-	</label>
-	<ul class="not-content" aria-live="polite"></ul>
+<not-found data-pages={JSON.stringify(pages)}>
+	<ul class="not-content"></ul>
 </not-found>
 
 <script>
-	type Page = { url: string; title: string; name: string; more: string; archived: boolean };
+	type Page = { url: string; title: string; summary?: string; name: string; more: string; archived: boolean };
 
 	const normalize = (value: string) =>
 		value.toLowerCase().replaceAll('ł', 'l').normalize('NFD').replace(/\p{M}/gu, '');
@@ -72,33 +65,8 @@ const pages = (await getCollection('docs'))
 		'not-found',
 		class extends HTMLElement {
 			connectedCallback() {
-				const input = this.querySelector('input')!;
-				const list = this.querySelector('ul')!;
 				const pages: Page[] = JSON.parse(this.dataset.pages!);
 				const index = pages.map((page) => ({ page, name: words(page.name), more: words(page.more) }));
-
-				const show = () => {
-					const query = words(input.value).map((word) => ({ word, weight: weigh(index, word) }));
-					const found = index
-						.map((entry) => ({ page: entry.page, points: score(entry, query) }))
-						.filter(({ points }) => points > 0)
-						.sort((a, b) => b.points - a.points)
-						.slice(0, 8);
-					const items = found.map(({ page }) => {
-						const item = document.createElement('li');
-						const link = document.createElement('a');
-						link.href = page.url;
-						link.textContent = page.title;
-						item.append(link, ` ${page.url}`, page.archived ? ` (${this.dataset.archived})` : '');
-						return item;
-					});
-					if (!items.length) {
-						const item = document.createElement('li');
-						item.textContent = this.dataset.none!;
-						items.push(item);
-					}
-					list.replaceChildren(...items);
-				};
 
 				// The words of the missing address, without the language prefix and file extension.
 				let path = location.pathname;
@@ -107,49 +75,59 @@ const pages = (await getCollection('docs'))
 				} catch {
 					// A malformed escape sequence: search the raw path.
 				}
-				input.value = words(path.replace(/^\/pl(?=\/|$)/, '').replace(/\.html?$/, '')).join(' ');
-				input.addEventListener('input', show);
-				show();
+				const query = words(path.replace(/^\/pl(?=\/|$)/, '').replace(/\.html?$/, ''))
+					.map((word) => ({ word, weight: weigh(index, word) }));
+
+				let found = index
+					.map((entry) => ({ page: entry.page, points: score(entry, query) }))
+					.filter(({ points }) => points > 0)
+					.sort((a, b) => b.points - a.points)
+					.map(({ page }) => page);
+				// Nothing resembles the address: suggest the articles.
+				if (!found.length) found = pages.filter(({ url }) => url.includes('/articles/'));
+
+				this.querySelector('ul')!.replaceChildren(
+					...found.slice(0, 5).map((page) => {
+						const item = document.createElement('li');
+						const link = document.createElement('a');
+						link.href = page.url;
+						link.textContent = page.title;
+						item.append(link);
+						if (page.summary) {
+							const summary = document.createElement('p');
+							summary.textContent = page.summary;
+							item.append(summary);
+						}
+						return item;
+					}),
+				);
 			}
 		},
 	);
 </script>
 
 <style>
-	label {
+	not-found {
 		display: block;
-		font-weight: 600;
-	}
-
-	input {
-		display: block;
-		inline-size: 100%;
-		margin-block-start: 0.5rem;
-		padding: 0.75rem 1rem;
-		border: 1px solid var(--sl-color-gray-5);
-		border-radius: 0.5rem;
-		background: var(--sl-color-black);
-		color: var(--sl-color-white);
-		font: inherit;
-		font-weight: 400;
+		margin-block-start: 1.5rem;
 	}
 
 	ul {
-		margin-block-start: 1rem;
 		list-style: none;
 		padding: 0;
-		color: var(--sl-color-gray-3);
-		font-size: var(--sl-text-sm);
 	}
 
 	not-found :global(li) {
-		padding-block: 0.5rem;
+		padding-block: 0.75rem;
 		border-block-end: 1px solid var(--sl-color-hairline);
 	}
 
 	not-found :global(a) {
-		font-size: var(--sl-text-base);
-		margin-inline-end: 0.5rem;
 		color: var(--sl-color-text-accent);
+	}
+
+	not-found :global(p) {
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-sm);
 	}
 </style>
