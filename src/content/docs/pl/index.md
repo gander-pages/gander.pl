@@ -23,7 +23,7 @@ Ta strona powstała jako miejsce, w którym spisuję istotne notatki i rozwiąza
 
 ## Popularne projekty
 
-- <a href="https://github.com/gander-mcp/osm-tagging-schema-mcp" target="_blank" rel="noopener" data-m:click="action=repo;project=osm-tagging-schema-mcp">osm-tagging-schema-mcp</a>: serwer `MCP` z narzędziami do schematu tagowania **OpenStreetMap** dla asystentów `AI`: walidacja tagów, sprawdzanie wartości, wyszukiwanie presetów i sugestie poprawek.
+- <a href="https://github.com/gander-mcp/osm-tagging-schema-mcp" target="_blank" rel="noopener" data-m:click="action=repo;project=osm-tagging-schema-mcp">osm-tagging-schema-mcp</a>: serwer `MCP` z narzędziami do schematu tagowania **OpenStreetMap** dla asystentów `AI`: walidacja tagów, sprawdzanie wartości, wyszukiwanie presetów i sugestie poprawek. <a href="/pl/projects/osm-tagging-schema-mcp" data-m:click="action=about;project=osm-tagging-schema-mcp">Opis</a>
 - <a href="https://github.com/gander-tools/nms-frigate-calc" target="_blank" rel="noopener" data-m:click="action=repo;project=nms-frigate-calc">nms-frigate-calc</a>: kalkulator do gry **No Man's Sky**, który pozwala szybko sprawdzić, czy fregata ma właściwe statystyki i czy warto ją kupić. <a href="/pl/projects/nms-frigate-calc" data-m:click="action=about;project=nms-frigate-calc">Opis</a> · <a href="https://nms.gander.tools/" target="_blank" rel="noopener" data-m:click="action=use_it;project=nms-frigate-calc">Wypróbuj!</a>
 - <a href="https://github.com/gander-tools/monkey-redmine-time-widget" target="_blank" rel="noopener" data-m:click="action=repo;project=monkey-redmine-time-widget">monkey-redmine-time-widget</a>: widżet **Redmine** pokazujący łączny czas pracy programistów.
 

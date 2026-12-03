@@ -23,7 +23,7 @@ I started this site as a place to write down important notes and solutions to pr
 
 ## Popular projects
 
-- <a href="https://github.com/gander-mcp/osm-tagging-schema-mcp" data-m:click="action=repo;project=osm-tagging-schema-mcp">osm-tagging-schema-mcp</a>: `MCP` server providing **OpenStreetMap** tagging schema tools for `AI` assistants: validate tags, query values, search presets, and suggest improvements.
+- <a href="https://github.com/gander-mcp/osm-tagging-schema-mcp" data-m:click="action=repo;project=osm-tagging-schema-mcp">osm-tagging-schema-mcp</a>: `MCP` server providing **OpenStreetMap** tagging schema tools for `AI` assistants: validate tags, query values, search presets, and suggest improvements. <a href="/projects/osm-tagging-schema-mcp" data-m:click="action=about;project=osm-tagging-schema-mcp">About</a>
 - <a href="https://github.com/gander-tools/nms-frigate-calc" data-m:click="action=repo;project=nms-frigate-calc">nms-frigate-calc</a>: a calculator for the game **No Man's Sky** that allows you to quickly check if a frigate has the correct statistics and if it is worth buying. <a href="/projects/nms-frigate-calc" data-m:click="action=about;project=nms-frigate-calc">About</a> · <a href="https://nms.gander.tools/" data-m:click="action=use_it;project=nms-frigate-calc">Use it!</a>
 - <a href="https://github.com/gander-tools/monkey-redmine-time-widget" data-m:click="action=repo;project=monkey-redmine-time-widget">monkey-redmine-time-widget</a>: **Redmine** widget for total dev time presentation.
 
