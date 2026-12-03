@@ -35,23 +35,21 @@
 		no-repeat center / contain;
 }
 
-/* Personal signature mark at the bottom of the home page. Drawn as a mask so it follows the theme. */
-.gander-sign {
-	text-align: center;
-	margin-block-start: 3rem;
+/* Home page: the duck avatar next to the signature mark. The mark is a mask so it follows the theme. */
+.symbols {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 3rem;
 }
 
-.gander-sign span {
-	display: inline-block;
+.symbols img,
+.gander-sign {
 	inline-size: 6rem;
 	block-size: 6rem;
-	background-color: currentColor;
-	mask: url('/assets/gander-sign.svg') no-repeat center / contain;
 }
 
-.gander-sign figcaption {
-	max-inline-size: 28rem;
-	margin: 0.75rem auto 0;
-	color: var(--sl-color-gray-3);
-	font-size: var(--sl-text-sm);
+.gander-sign {
+	background-color: var(--sl-color-white);
+	mask: url('/assets/gander-sign.svg') no-repeat center / contain;
 }

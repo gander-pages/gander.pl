@@ -50,7 +50,15 @@ Ta strona powstała jako miejsce, w którym spisuję istotne notatki i rozwiąza
   <a href="https://github.com/diff-voyager" target="_blank" rel="noopener" data-m:click="action=org;org=diff-voyager"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/diff-voyager.svg" alt="Diff Voyager" width="100" height="100"></a>
 </div>
 
-<figure class="gander-sign not-content">
-  <span role="img" aria-label="Mój znaczek"></span>
-  <figcaption>To mój znaczek, którego czasami używam od dziecka. Moim oficjalnym awatarem od około 10 lat jest kaczuszka, ale gdy chcę się podpisać symbolem, używam właśnie tego. Widniał na moim pierwszym logu geocachingowym, a zdjęcia będzie można zobaczyć na stronie poświęconej geocachingowi (w budowie).</figcaption>
-</figure>
+## Mój symbol
+
+<div class="symbols not-content">
+  <img src="/assets/gander-duck.svg" alt="Żółta kaczuszka, mój awatar" width="96" height="96">
+  <span class="gander-sign" role="img" aria-label="Mój znaczek"></span>
+</div>
+
+Od około 10 lat moim oficjalnym awatarem jest żółta kaczuszka. Gdy jednak chcę się gdzieś podpisać symbolem, rysuję ten drugi znak.
+
+Rysuję go, odkąd pamiętam. Wymyśliłem go sam, nigdzie indziej na niego nie trafiłem i nie znalazłem, żeby cokolwiek znaczył. Pytałem o to nawet AI. To po prostu mój podpis bez inicjałów.
+
+Widniał na moim pierwszym logu geocachingowym, a zdjęcia będzie można zobaczyć na stronie poświęconej geocachingowi (w budowie).
