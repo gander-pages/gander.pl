@@ -17,6 +17,16 @@ npm run dev
 | `npm run build`   | Build the site for production      |
 | `npm run preview` | Serve the production build locally |
 
+## Analytics
+
+Each tracker is added only when its variables are set at build time. On Cloudflare, define them as build variables of the Worker (not runtime variables). `.env` files are not read. Umami counts visits on `gander.pl` only.
+
+| Variable          | Example                                |
+|-------------------|----------------------------------------|
+| `VITE_UMAMI_SRC`  | `https://cloud.umami.is/script.js`     |
+| `VITE_UMAMI_ID`   | Website ID from the Umami dashboard    |
+| `VITE_MEDAMA_SRC` | `https://medama.gander.tools/script.js` |
+
 ## Feeds
 
 | Format        | English      | Polish          |

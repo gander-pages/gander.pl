@@ -33,7 +33,13 @@ const head = [
 if (process.env.VITE_UMAMI_ID && process.env.VITE_UMAMI_SRC) {
   head.push({
     tag: 'script',
-    attrs: { async: true, 'data-website-id': process.env.VITE_UMAMI_ID, src: process.env.VITE_UMAMI_SRC },
+    attrs: {
+      defer: true,
+      'data-website-id': process.env.VITE_UMAMI_ID,
+      // Count production visits only, not previews or local builds.
+      'data-domains': 'gander.pl',
+      src: process.env.VITE_UMAMI_SRC,
+    },
   });
 }
 
