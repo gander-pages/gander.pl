@@ -1,4 +1,5 @@
 ---
+archived: "Skrypt zakłada dawny interfejs JSFiddle."
 lastUpdated: 2023-04-11T01:21:17+02:00
 title: "JSFiddle: szybkie dodawanie predefiniowanych zasobów zewnętrznych"
 topic: javascript

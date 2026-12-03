@@ -1,4 +1,5 @@
 ---
+archived: "A single setting based on an old Cinnamon 2 answer."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: MATE Desktop Environment
 topic: linux

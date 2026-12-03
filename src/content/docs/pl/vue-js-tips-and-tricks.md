@@ -1,4 +1,5 @@
 ---
+archived: "Dotyczy głównie Vue 2 i Vue CLI, które nie są już rozwijane."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Porady i triki Vue.js
 topic: javascript

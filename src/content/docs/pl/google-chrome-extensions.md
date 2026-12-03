@@ -1,4 +1,5 @@
 ---
+archived: "Wymienione rozszerzenia powstały dla starego Google Analytics."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Rozszerzenia Google Chrome
 topic: frontend

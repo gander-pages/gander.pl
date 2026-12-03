@@ -1,4 +1,5 @@
 ---
+archived: "Pakiet dconf-tools został wycofany z aktualnych dystrybucji."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: dconf-tools
 topic: linux

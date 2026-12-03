@@ -1,4 +1,5 @@
 ---
+archived: "Opiera się na vue-cli-service z nierozwijanego już Vue CLI."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: JetBrains IDE - File Watchers
 topic: jetbrains

@@ -1,4 +1,5 @@
 ---
+archived: "Mostly about Vue 2 and Vue CLI, which are no longer developed."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Vue.js tips and tricks
 topic: javascript

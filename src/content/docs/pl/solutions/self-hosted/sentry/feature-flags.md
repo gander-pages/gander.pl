@@ -1,4 +1,5 @@
 ---
+archived: "Zrzut flag funkcji Sentry z 2024 roku; listy od tego czasu się zmieniły."
 lastUpdated: 2024-11-25T21:48:28+01:00
 title: "Sentry: flagi funkcji (Feature Flags)"
 description: "Listy stałych i tymczasowych (Early Adopter) flag funkcji w self-hosted Sentry, z odnośnikami do kodu źródłowego."

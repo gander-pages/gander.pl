@@ -1,4 +1,5 @@
 ---
+archived: "Ubuntu 16.04 nie jest już wspierane, a repozytorium apt.dockerproject.org nie istnieje."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Docker Engine i Docker Compose na Ubuntu 16.04
 topic: docker

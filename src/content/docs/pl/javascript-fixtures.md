@@ -1,4 +1,5 @@
 ---
+archived: "Poprawki pod dawny układ konkretnych stron."
 lastUpdated: 2023-04-11T01:21:17+02:00
 title: Poprawki w JavaScript
 topic: javascript
