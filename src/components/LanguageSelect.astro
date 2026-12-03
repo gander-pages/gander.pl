@@ -32,7 +32,7 @@ const locales = Object.entries(config.locales ?? {}).map(([code, locale]) => ({
 					lang={lang}
 					title={label}
 					aria-current={current ? 'page' : undefined}
-					data-m:click={`action=language;target=${lang}`}
+					data-track={`action=language;target=${lang}`}
 				>
 					<span aria-hidden="true">{flags[code] ?? code}</span>
 					<span class="sr-only">{label}</span>
