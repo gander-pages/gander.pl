@@ -19,7 +19,7 @@ npm run dev
 
 ## Analytics
 
-Each tracker is added only when its variables are set at build time. On Cloudflare, define them as build variables of the Worker (not runtime variables). `.env` files are not read. Umami counts visits on `gander.pl` only.
+Each tracker is added only when its variables are set at build time. On Cloudflare, define them as build variables of the Worker (not runtime variables). `.env` files are not read. Both trackers count visits on `gander.pl` only (Umami through `data-domains`, Medama because the Worker removes its script elsewhere).
 
 | Variable          | Example                                |
 |-------------------|----------------------------------------|
