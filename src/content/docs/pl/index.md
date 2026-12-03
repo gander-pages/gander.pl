@@ -61,4 +61,4 @@ Od około 10 lat moim oficjalnym awatarem jest żółta kaczuszka. Gdy jednak ch
 
 Rysuję go, odkąd pamiętam. Wymyśliłem go sam, nigdzie indziej na niego nie trafiłem i nie znalazłem, żeby cokolwiek znaczył. Pytałem o to nawet AI. To po prostu mój podpis bez inicjałów.
 
-Widniał na moim pierwszym logu geocachingowym, a zdjęcia będzie można zobaczyć na stronie poświęconej geocachingowi (w budowie).
+Widniał na moim pierwszym logu geocachingowym, a zdjęcia będzie można zobaczyć na <a href="https://geocaching.gander.pl/pl/first-log" target="_blank" rel="noopener">stronie poświęconej geocachingowi</a> (w budowie).
