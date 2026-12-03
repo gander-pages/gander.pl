@@ -29,7 +29,7 @@ export const collections = {
     docs: defineCollection({
         loader: docsLoader(),
         // `archived` holds the reason; it drives the banner (src/routeData.ts) and the /archived list.
-        schema: docsSchema({ extend: z.object({ topic: z.enum(topics).optional(), archived: z.string().optional() }) }),
+        schema: docsSchema({ extend: z.object({ topic: z.enum(topics).optional(), archived: z.string().optional(), tags: z.array(z.string()).optional() }) }),
     }),
     // UI strings per locale (src/content/i18n/<lang>.json), including our own component keys.
     i18n: defineCollection({
