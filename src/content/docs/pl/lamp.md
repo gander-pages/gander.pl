@@ -1,4 +1,5 @@
 ---
+archived: "Opiera się na PHP 5.6–7.1, które nie są już wspierane."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: LAMP
 topic: docker
@@ -93,5 +94,5 @@ services:
 ### Powiązane treści:
 
 *   [Moje .bash\_aliases](/my-bash-aliases)
-*   [Porady dotyczące Dockera](/docker-tips)
+*   [Porady dotyczące Dockera](/pl/notes/docker)
 *   [Docker Engine i Docker Compose na Ubuntu 16.04](/docker-engine-and-docker-compose-on-ubuntu-16-04)
