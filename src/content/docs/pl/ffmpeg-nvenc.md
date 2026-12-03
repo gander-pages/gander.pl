@@ -1,4 +1,5 @@
 ---
+archived: "Instrukcja dla CUDA 10.2 i Linux Mint 19.3."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: FFmpeg z akceleracją NVIDIA
 topic: linux

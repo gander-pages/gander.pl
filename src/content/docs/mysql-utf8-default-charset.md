@@ -1,4 +1,5 @@
 ---
+archived: "utf8mb4 has been the default character set since MySQL 8.0."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: MySQL utf8 Default Charset
 topic: database

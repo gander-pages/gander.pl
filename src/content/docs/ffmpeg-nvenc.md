@@ -1,4 +1,5 @@
 ---
+archived: "Written for CUDA 10.2 and Linux Mint 19.3."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: FFmpeg with NVIDIA Acceleration
 topic: linux

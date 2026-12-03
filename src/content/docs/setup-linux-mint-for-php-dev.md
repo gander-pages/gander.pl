@@ -1,4 +1,5 @@
 ---
+archived: "Installs PHP 7.3 and Node.js 10, which are no longer supported."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Setup Linux Mint for PHP Dev
 topic: linux

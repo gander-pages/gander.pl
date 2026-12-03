@@ -1,4 +1,5 @@
 ---
+archived: "Dotyczy głównie Silexa i PhpStorma z 2016 roku; to, co nadal przydatne, jest w notatkach o JetBrains."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Porady i triki PhpStorm
 topic: jetbrains

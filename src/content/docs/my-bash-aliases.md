@@ -1,4 +1,5 @@
 ---
+archived: "Relies on the old docker-compose command and Node.js 4–7 images."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: My .bash_aliases
 topic: linux

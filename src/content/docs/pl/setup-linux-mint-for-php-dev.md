@@ -1,4 +1,5 @@
 ---
+archived: "Instaluje PHP 7.3 i Node.js 10, które nie są już wspierane."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Konfiguracja Linux Mint do programowania w PHP
 topic: linux

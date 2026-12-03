@@ -1,4 +1,5 @@
 ---
+archived: "Skrypty przechowują hasło do VPN otwartym tekstem."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Jak połączyć się z VPN, gdy CLI pyta o hasło
 topic: linux

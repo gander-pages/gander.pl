@@ -1,4 +1,5 @@
 ---
+archived: "Ustawienie pamięci dla starego zestawu Graylog i Elasticsearch."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Zużycie pamięci/sterty przez Graylog
 topic: self-hosted

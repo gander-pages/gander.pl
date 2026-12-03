@@ -1,4 +1,5 @@
 ---
+archived: "A collection of unrelated fragments, no longer maintained."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Code Snippets
 topic: javascript
