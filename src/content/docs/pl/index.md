@@ -49,3 +49,8 @@ Ta strona powstała jako miejsce, w którym spisuję istotne notatki i rozwiąza
   <a href="https://github.com/gander-archive" target="_blank" rel="noopener" data-m:click="action=org;org=gander-archive"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/archive.svg" alt="Archive" width="100" height="100"></a>
   <a href="https://github.com/diff-voyager" target="_blank" rel="noopener" data-m:click="action=org;org=diff-voyager"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/diff-voyager.svg" alt="Diff Voyager" width="100" height="100"></a>
 </div>
+
+<figure class="gander-sign not-content">
+  <span role="img" aria-label="Mój znaczek"></span>
+  <figcaption>To mój znaczek, którego czasami używam od dziecka. Moim oficjalnym awatarem od około 10 lat jest kaczuszka, ale gdy chcę się podpisać symbolem, używam właśnie tego. Widniał na moim pierwszym logu geocachingowym, a zdjęcia będzie można zobaczyć na stronie poświęconej geocachingowi (w budowie).</figcaption>
+</figure>

@@ -49,3 +49,8 @@ I started this site as a place to write down important notes and solutions to pr
   <a href="https://github.com/gander-archive" class="no-external-icon" data-m:click="action=org;org=gander-archive"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/archive.svg" alt="Archive" width="100" height="100"></a>
   <a href="https://github.com/diff-voyager" class="no-external-icon" data-m:click="action=org;org=diff-voyager"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/diff-voyager.svg" alt="Diff Voyager" width="100" height="100"></a>
 </div>
+
+<figure class="gander-sign not-content">
+  <span role="img" aria-label="My signature mark"></span>
+  <figcaption>This is my mark, which I have used now and then since childhood. The duck has been my official avatar for about 10 years, but when I want to sign with a symbol, this is the one I use. It appeared on my first geocaching log; photos will be available on my geocaching site (under construction).</figcaption>
+</figure>
