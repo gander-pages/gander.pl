@@ -6,6 +6,7 @@ const { id, locale, lang, entry, lastUpdated } = Astro.locals.starlightRoute;
 // Strip the locale prefix so that /pl and /pl/... map to the same sections as their English pages.
 const slug = locale && (id === locale || id.startsWith(`${locale}/`)) ? id.slice(locale.length + 1) : id;
 const isHome = slug === '';
+const isNotFound = slug === '404';
 
 // Medama page event properties (requires "Page View Events" enabled in the Medama tracker settings).
 const section = isHome ? 'home' : slug.includes('/') ? slug.split('/')[0] : 'root';
@@ -19,11 +20,24 @@ const pageEvent = [
 
 <span hidden data-m:load={pageEvent}></span>
 {
-	isHome ? (
-		<h1 id="_top" class="sr-only">
+	isHome || isNotFound ? (
+		<h1 id="_top" class:list={['sr-only', { 'not-found-title': isNotFound }]}>
 			{entry.data.title}
 		</h1>
 	) : (
 		<Default />
 	)
 }
+
+<style>
+	@layer starlight.core {
+		/* The 404 page opens with its message box, so the hidden title takes no room. */
+		:global(.content-panel:has(.not-found-title)) {
+			padding-block: 0;
+		}
+
+		:global(.content-panel:has(.not-found-title) + .content-panel) {
+			border-top: 0;
+		}
+	}
+</style>
