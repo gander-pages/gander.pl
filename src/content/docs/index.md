@@ -61,4 +61,4 @@ The yellow duck has been my official avatar for about 10 years. But when I want 
 
 I have been drawing it for as long as I can remember. I made it up myself, I have never come across it anywhere else and I have not found that it means anything. I even asked AI. It is simply my signature without initials.
 
-It appeared on my first geocaching log; photos will be available on my geocaching site (under construction).
+It appeared on my first geocaching log; photos will be available on <a href="https://geocaching.gander.pl/first-log">my geocaching site</a> (under construction).
