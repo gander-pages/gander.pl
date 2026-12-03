@@ -9,20 +9,21 @@ import { copyFileSync, existsSync, readdirSync } from 'node:fs';
 // Polish pages that really exist. Starlight renders every other docs page under /pl/ as an
 // English fallback copy; those copies stay out of the sitemap and get `noindex` (see Head.astro).
 const plPages = new Set(
-  readdirSync(new URL('./src/content/docs/pl/', import.meta.url), { recursive: true })
+  readdirSync(new URL('./src/content/docs/pl/', import.meta.url), { recursive: true, encoding: 'utf8' })
     .filter((file) => /\.mdx?$/.test(file))
     .map((file) => file.replace(/\.mdx?$/, '').replace(/(^|\/)index$/, ''))
     .map((slug) => (slug ? `/pl/${slug}` : '/pl')),
 );
 
 // A /pl/ page exists when it has a Polish file or an English one to fall back to.
-const hasPlPage = (slug) =>
+const hasPlPage = (/** @type {string} */ slug) =>
   ['', 'pl/'].some((dir) =>
     ['.md', '.mdx', '/index.md', '/index.mdx'].some((end) =>
       existsSync(new URL(`./src/content/docs/${dir}${slug}${end}`, import.meta.url)),
     ),
   );
 
+/** @type {NonNullable<import('@astrojs/starlight/types').StarlightUserConfig['head']>} */
 const head = [
   { tag: 'link', attrs: { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' } },
   { tag: 'link', attrs: { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32x32.png' } },
