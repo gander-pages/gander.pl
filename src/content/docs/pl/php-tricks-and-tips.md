@@ -1,4 +1,5 @@
 ---
+archived: "Pojedyncza wskazówka o OPcache z czasów osobnego Zend Optimizer+."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Triki i porady PHP
 topic: php

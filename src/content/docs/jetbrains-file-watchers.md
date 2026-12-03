@@ -1,4 +1,5 @@
 ---
+archived: "Built around vue-cli-service from the discontinued Vue CLI."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: JetBrains IDE - File Watchers
 topic: jetbrains

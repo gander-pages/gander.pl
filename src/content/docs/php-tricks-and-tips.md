@@ -1,4 +1,5 @@
 ---
+archived: "A single OPcache tip from the time of the standalone Zend Optimizer+."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: PHP Tricks and Tips
 topic: php

@@ -1,0 +1,20 @@
+---
+import { getCollection } from 'astro:content';
+
+// A prop, not Astro.locals.starlightRoute: llms.txt renders this page outside Starlight.
+const { locale } = Astro.props;
+const prefix = locale ? `${locale}/` : '';
+const pages = (await getCollection('docs'))
+	.filter(({ id, data }) => data.archived && (locale ? id.startsWith(prefix) : !id.startsWith('pl/')))
+	.sort((a, b) => a.data.title.localeCompare(b.data.title, locale));
+---
+
+<ul>
+	{
+		pages.map(({ id, data }) => (
+			<li>
+				<a href={`/${id}`}>{data.title}</a>: {data.archived}
+			</li>
+		))
+	}
+</ul>

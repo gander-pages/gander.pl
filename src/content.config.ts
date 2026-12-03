@@ -28,13 +28,21 @@ const topics = [
 export const collections = {
     docs: defineCollection({
         loader: docsLoader(),
-        schema: docsSchema({ extend: z.object({ topic: z.enum(topics).optional() }) }),
+        // `archived` holds the reason; it drives the banner (src/routeData.ts) and the /archived list.
+        schema: docsSchema({ extend: z.object({ topic: z.enum(topics).optional(), archived: z.string().optional() }) }),
     }),
     // UI strings per locale (src/content/i18n/<lang>.json), including our own component keys.
     i18n: defineCollection({
         loader: i18nLoader(),
         schema: i18nSchema({
-            extend: z.object({ 'privacyNotice.label': z.string(), 'privacyNotice.text': z.string() }).partial(),
+            extend: z
+                .object({
+                    'privacyNotice.label': z.string(),
+                    'privacyNotice.text': z.string(),
+                    'archived.banner': z.string(),
+                    'archived.link': z.string(),
+                })
+                .partial(),
         }),
     }),
 };

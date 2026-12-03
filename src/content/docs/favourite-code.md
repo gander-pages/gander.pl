@@ -1,4 +1,5 @@
 ---
+archived: "Recommends libraries for Silex and Pimple; Silex is no longer maintained."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Favourite code
 topic: php

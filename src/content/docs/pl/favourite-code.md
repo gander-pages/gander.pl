@@ -1,4 +1,5 @@
 ---
+archived: "Poleca biblioteki dla Silexa i Pimple; Silex nie jest już utrzymywany."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Ulubiony kod
 topic: php

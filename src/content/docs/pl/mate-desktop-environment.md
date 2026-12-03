@@ -1,4 +1,5 @@
 ---
+archived: "Pojedyncze ustawienie oparte na starej odpowiedzi dla Cinnamona 2."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Środowisko graficzne MATE
 topic: linux

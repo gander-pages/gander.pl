@@ -1,4 +1,5 @@
 ---
+archived: "Solves a problem from the docker-machine era; docker-machine is discontinued."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Disable Docker TLS
 topic: docker

@@ -1,4 +1,5 @@
 ---
+archived: "Written for Linux Mint 20 and the NVIDIA 450 driver."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Linux Mint 20 NVIDIA Driver
 topic: linux

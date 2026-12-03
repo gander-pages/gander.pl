@@ -1,4 +1,5 @@
 ---
+archived: "Obejście problemu z uruchamianiem konkretnego, starego systemu."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Skanowanie w poszukiwaniu systemów plików btrfs (Scanning for btrfs file systems)
 topic: linux

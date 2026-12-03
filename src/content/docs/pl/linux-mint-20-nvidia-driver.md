@@ -1,4 +1,5 @@
 ---
+archived: "Instrukcja dla Linux Mint 20 i sterownika NVIDIA 450."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Sterownik NVIDIA w Linux Mint 20
 topic: linux

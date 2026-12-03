@@ -1,4 +1,5 @@
 ---
+archived: "The script relies on the old layout of the target websites."
 lastUpdated: 2023-04-11T01:21:17+02:00
 title: InPost tracking number to link converter
 topic: javascript
