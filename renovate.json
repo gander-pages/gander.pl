@@ -2,10 +2,10 @@
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
     "extends": [
         "github>gander-settings/renovate",
-        "github>gander-settings/renovate:pin(node,24)",
+        "github>gander-settings/renovate:pin(node,26)",
         "github>gander-settings/renovate:pin(astro,7)",
         "github>gander-settings/renovate:pin(@astrojs/starlight,0.42)",
-        "github>gander-settings/renovate:before(@types/node,25)"
+        "github>gander-settings/renovate:before(@types/node,27)"
     ],
     "packageRules": [
         {

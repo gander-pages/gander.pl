@@ -4,7 +4,7 @@ Technical articles, code solutions and development guides, built with [Astro Sta
 
 ## Development
 
-Requires [Node.js](https://nodejs.org/) v24 (see `.nvmrc`).
+Requires [Node.js](https://nodejs.org/) v26 (see `.nvmrc`).
 
 ```bash
 npm ci
