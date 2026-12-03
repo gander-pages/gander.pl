@@ -1,8 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
-import { satteri } from '@astrojs/markdown-satteri';
-import { externalLinks } from './src/plugins/external-links.mjs';
 import { externalInlineScripts } from './src/integrations/external-inline-scripts.mjs';
 import sitemap from '@astrojs/sitemap';
 import starlightLlmsTxt from 'starlight-llms-txt';
@@ -46,11 +44,6 @@ if (process.env.VITE_MEDAMA_SRC) {
 export default defineConfig({
   site: 'https://gander.pl',
   trailingSlash: 'never',
-  markdown: {
-    // External Markdown links get target="_blank" at build time (also in astro dev);
-    // the Worker covers every other link in production. See src/plugins/external-links.mjs.
-    processor: satteri({ hastPlugins: [externalLinks()] }),
-  },
   vite: {
     // Never inline small hoisted scripts into the HTML; they become /_astro/*.js files instead.
     build: { assetsInlineLimit: 0 },
