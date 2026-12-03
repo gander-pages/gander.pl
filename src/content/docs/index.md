@@ -50,7 +50,15 @@ I started this site as a place to write down important notes and solutions to pr
   <a href="https://github.com/diff-voyager" class="no-external-icon" data-m:click="action=org;org=diff-voyager"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/diff-voyager.svg" alt="Diff Voyager" width="100" height="100"></a>
 </div>
 
-<figure class="gander-sign not-content">
-  <span role="img" aria-label="My signature mark"></span>
-  <figcaption>This is my mark, which I have used now and then since childhood. The duck has been my official avatar for about 10 years, but when I want to sign with a symbol, this is the one I use. It appeared on my first geocaching log; photos will be available on my geocaching site (under construction).</figcaption>
-</figure>
+## My symbol
+
+<div class="symbols not-content">
+  <img src="/assets/gander-duck.svg" alt="Yellow duck, my avatar" width="96" height="96">
+  <span class="gander-sign" role="img" aria-label="My signature mark"></span>
+</div>
+
+The yellow duck has been my official avatar for about 10 years. But when I want to sign something with a symbol, I draw the other one.
+
+I have been drawing it for as long as I can remember. I made it up myself, I have never come across it anywhere else and I have not found that it means anything. I even asked AI. It is simply my signature without initials.
+
+It appeared on my first geocaching log; photos will be available on my geocaching site (under construction).
