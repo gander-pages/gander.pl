@@ -6,7 +6,7 @@ import { externalLinks } from './src/plugins/external-links.mjs';
 import { externalInlineScripts } from './src/integrations/external-inline-scripts.mjs';
 import sitemap from '@astrojs/sitemap';
 import starlightLlmsTxt from 'starlight-llms-txt';
-import { readdirSync } from 'node:fs';
+import { copyFileSync, existsSync, readdirSync } from 'node:fs';
 
 // Polish pages that really exist. Starlight renders every other docs page under /pl/ as an
 // English fallback copy; those copies stay out of the sitemap and get `noindex` (see Head.astro).
@@ -16,6 +16,14 @@ const plPages = new Set(
     .map((file) => file.replace(/\.mdx?$/, '').replace(/(^|\/)index$/, ''))
     .map((slug) => (slug ? `/pl/${slug}` : '/pl')),
 );
+
+// A /pl/ page exists when it has a Polish file or an English one to fall back to.
+const hasPlPage = (slug) =>
+  ['', 'pl/'].some((dir) =>
+    ['.md', '.mdx', '/index.md', '/index.mdx'].some((end) =>
+      existsSync(new URL(`./src/content/docs/${dir}${slug}${end}`, import.meta.url)),
+    ),
+  );
 
 const head = [
   { tag: 'link', attrs: { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' } },
@@ -170,5 +178,20 @@ export default defineConfig({
     }),
     // Last, so it sees the final HTML: moves the remaining inline scripts (Starlight's) into files.
     externalInlineScripts(),
+    // Cloudflare serves the nearest 404.html, so the Polish page needs that file name under /pl/.
+    {
+      name: 'polish-404',
+      hooks: {
+        'astro:build:done': ({ dir }) => copyFileSync(new URL('pl/404/index.html', dir), new URL('pl/404.html', dir)),
+        // astro dev only knows the English 404 page, so send unknown /pl/ pages to the Polish one.
+        'astro:server:setup': ({ server }) => {
+          server.middlewares.use((req, _res, next) => {
+            const slug = req.url?.match(/^\/pl\/([^.?]+?)\/?(\?.*)?$/)?.[1];
+            if (slug && !hasPlPage(slug)) req.url = '/pl/404';
+            next();
+          });
+        },
+      },
+    },
   ],
 });

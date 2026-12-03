@@ -1,0 +1,155 @@
+---
+import { getCollection } from 'astro:content';
+
+// A prop, not Astro.locals.starlightRoute: llms.txt renders this page outside Starlight.
+const { locale } = Astro.props;
+const prefix = locale ? `${locale}/` : '';
+const text = locale === 'pl'
+	? { label: 'Szukaj strony', none: 'Nic nie pasuje. Zajrzyj do menu po lewej.', archived: 'archiwum' }
+	: { label: 'Find a page', none: 'Nothing matches. Try the menu on the left.', archived: 'archived' };
+
+// Every page of this language; the script below ranks them against the requested address.
+const pages = (await getCollection('docs'))
+	.filter(({ id, data }) => !data.draft && !/(^|\/)(404|index)$/.test(id) && (locale ? id.startsWith(prefix) : !id.startsWith('pl/')))
+	.map(({ id, data, body }) => ({
+		url: `/${id}`,
+		title: data.title,
+		name: `${id.slice(prefix.length)} ${data.title}`,
+		more: [data.description, ...(data.tags ?? []), ...((body ?? '').match(/^#{2,4} .+$/gm) ?? [])].join(' '),
+		archived: Boolean(data.archived),
+	}));
+---
+
+<not-found data-pages={JSON.stringify(pages)} data-none={text.none} data-archived={text.archived}>
+	<label>
+		{text.label}
+		<input type="search" autocomplete="off" />
+	</label>
+	<ul class="not-content" aria-live="polite"></ul>
+</not-found>
+
+<script>
+	type Page = { url: string; title: string; name: string; more: string; archived: boolean };
+
+	const normalize = (value: string) =>
+		value.toLowerCase().replaceAll('ł', 'l').normalize('NFD').replace(/\p{M}/gu, '');
+	const words = (value: string) => normalize(value).split(/[^a-z0-9]+/).filter((word) => word.length > 1);
+	const pairs = (value: string) => new Set(Array.from(value.slice(1), (_, i) => value.slice(i, i + 2)));
+	// Share of two-letter pairs two words have in common, so that typos still match.
+	const similarity = (a: string, b: string) => {
+		const [x, y] = [pairs(a), pairs(b)];
+		const common = [...x].filter((pair) => y.has(pair)).length;
+		return (2 * common) / (x.size + y.size || 1);
+	};
+
+	type Indexed = { page: Page; name: string[]; more: string[] };
+
+	const starts = (list: string[], word: string) => list.some((other) => other.startsWith(word));
+
+	// Rare words say more about the wanted page than common ones such as "tips".
+	const weigh = (index: Indexed[], word: string) => {
+		const found = index.filter(({ name, more }) => starts(name, word) || starts(more, word)).length;
+		return Math.log(1 + index.length / (found || 1));
+	};
+
+	const score = ({ page, name, more }: Indexed, query: { word: string; weight: number }[]) => {
+		let total = 0;
+		for (const { word, weight } of query) {
+			const mentions = more.filter((other) => other.startsWith(word)).length;
+			if (starts(name, word)) total += 3 * weight;
+			// A page that mentions the word several times ranks above one that mentions it once.
+			else if (mentions) total += (2 + 0.2 * Math.min(mentions, 3)) * weight;
+			else {
+				const best = Math.max(0, ...name.map((other) => similarity(word, other)));
+				// Typos get no rarity weight: a misspelt word matches no page, which would count as very rare.
+				if (best >= 0.5) total += 2 * best;
+			}
+		}
+		return page.archived ? total * 0.4 : total;
+	};
+
+	customElements.define(
+		'not-found',
+		class extends HTMLElement {
+			connectedCallback() {
+				const input = this.querySelector('input')!;
+				const list = this.querySelector('ul')!;
+				const pages: Page[] = JSON.parse(this.dataset.pages!);
+				const index = pages.map((page) => ({ page, name: words(page.name), more: words(page.more) }));
+
+				const show = () => {
+					const query = words(input.value).map((word) => ({ word, weight: weigh(index, word) }));
+					const found = index
+						.map((entry) => ({ page: entry.page, points: score(entry, query) }))
+						.filter(({ points }) => points > 0)
+						.sort((a, b) => b.points - a.points)
+						.slice(0, 8);
+					const items = found.map(({ page }) => {
+						const item = document.createElement('li');
+						const link = document.createElement('a');
+						link.href = page.url;
+						link.textContent = page.title;
+						item.append(link, ` ${page.url}`, page.archived ? ` (${this.dataset.archived})` : '');
+						return item;
+					});
+					if (!items.length) {
+						const item = document.createElement('li');
+						item.textContent = this.dataset.none!;
+						items.push(item);
+					}
+					list.replaceChildren(...items);
+				};
+
+				// The words of the missing address, without the language prefix and file extension.
+				let path = location.pathname;
+				try {
+					path = decodeURIComponent(path);
+				} catch {
+					// A malformed escape sequence: search the raw path.
+				}
+				input.value = words(path.replace(/^\/pl(?=\/|$)/, '').replace(/\.html?$/, '')).join(' ');
+				input.addEventListener('input', show);
+				show();
+			}
+		},
+	);
+</script>
+
+<style>
+	label {
+		display: block;
+		font-weight: 600;
+	}
+
+	input {
+		display: block;
+		inline-size: 100%;
+		margin-block-start: 0.5rem;
+		padding: 0.75rem 1rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.5rem;
+		background: var(--sl-color-black);
+		color: var(--sl-color-white);
+		font: inherit;
+		font-weight: 400;
+	}
+
+	ul {
+		margin-block-start: 1rem;
+		list-style: none;
+		padding: 0;
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-sm);
+	}
+
+	not-found :global(li) {
+		padding-block: 0.5rem;
+		border-block-end: 1px solid var(--sl-color-hairline);
+	}
+
+	not-found :global(a) {
+		font-size: var(--sl-text-base);
+		margin-inline-end: 0.5rem;
+		color: var(--sl-color-text-accent);
+	}
+</style>
