@@ -1,4 +1,5 @@
 ---
+archived: "A memory setting for an old Graylog and Elasticsearch stack."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Graylog Memory/Heap usage
 topic: self-hosted

@@ -1,4 +1,5 @@
 ---
+archived: "Node.js now has a built-in promise-based setTimeout."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Awesome Node.js Scripts
 topic: javascript

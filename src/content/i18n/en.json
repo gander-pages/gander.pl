@@ -2,5 +2,7 @@
 	"privacyNotice.label": "Privacy notice",
 	"privacyNotice.text": "This site does not profile its visitors and respects GDPR.",
 	"archived.banner": "This page is archived.",
-	"archived.link": "All archived pages"
+	"archived.link": "All archived pages",
+	"blueskyQr.follow": "Follow me on Bluesky",
+	"blueskyQr.alt": "QR code linking to the @gander.pl profile on Bluesky"
 }

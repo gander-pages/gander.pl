@@ -2,8 +2,8 @@ import { execFileSync } from 'node:child_process';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { Feed } from 'feed';
 
-// Only the maintained article sections go into the feeds; legacy root pages are under content review.
-const ARTICLE_SECTIONS = ['articles/', 'solutions/', 'tools/'];
+// Only articles go into the feeds; everything else on the site is notes.
+const ARTICLE_SECTIONS = ['articles/'];
 
 // Absolute path, so the build does not run whatever `git` comes first on PATH.
 const GIT = '/usr/bin/git';

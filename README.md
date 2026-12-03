@@ -25,7 +25,7 @@ npm run dev
 | Atom 1.0      | `/atom.xml`  | `/pl/atom.xml`  |
 | JSON Feed 1.1 | `/feed.json` | `/pl/feed.json` |
 
-Every article under `articles/`, `solutions/` and `tools/` needs a `description`, otherwise the build fails.
+Feeds carry the pages under `articles/`. Each of them needs a `description`, otherwise the build fails.
 
 ## License
 

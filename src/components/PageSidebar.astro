@@ -1,0 +1,45 @@
+---
+import Default from '@astrojs/starlight/components/PageSidebar.astro';
+import BlueskyQr from './BlueskyQr.astro';
+
+// The 404 page keeps the right column for the QR code, without a table of contents.
+const is404 = /(^|\/)404$/.test(Astro.locals.starlightRoute.entry.id);
+---
+
+{!is404 && <Default />}
+
+{
+	/* The right column exists only on wide screens and pages with a table of contents; the footer covers the rest. */
+	Astro.locals.starlightRoute.toc && (
+		<div class:list={['sidebar-qr', 'sl-hidden', 'lg:sl-block', { 'no-toc': is404 }]}>
+			<BlueskyQr />
+		</div>
+	)
+}
+
+<style>
+	@layer starlight.core {
+		.sidebar-qr {
+			/* The right column spans past the viewport, so match the table of contents width. */
+			width: var(--sl-sidebar-width);
+			padding-inline: var(--sl-sidebar-pad-x);
+			/* Keep the code above the fixed privacy notice bar. */
+			padding-block: 1.5rem calc(1.5rem + var(--privacy-notice-height));
+			border-top: 1px solid var(--sl-color-hairline);
+		}
+
+		/* No mobile table of contents bar either, so do not reserve room for it. */
+		:global(html:has(.sidebar-qr.no-toc)) {
+			--sl-mobile-toc-height: 0rem;
+		}
+
+		.sidebar-qr.no-toc {
+			border-top: 0;
+		}
+
+		/* Left-aligned with the table of contents; the footer copy stays centred. */
+		.sidebar-qr :global(.bluesky-qr) {
+			margin-inline: 0;
+		}
+	}
+</style>

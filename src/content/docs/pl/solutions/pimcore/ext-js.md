@@ -1,4 +1,5 @@
 ---
+archived: "Krótkie wskazówki związane z ExtJS 7.0.0 w Pimcore 11; nie są już utrzymywane."
 lastUpdated: 2023-11-29T10:52:15+01:00
 title: "Pimcore: ExtJS"
 description: "Krótkie wskazówki o ExtJS w Pimcore 11: używana wersja, udostępnianie tras Symfony i właściwe dla Pimcore Class.create."

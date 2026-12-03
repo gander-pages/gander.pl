@@ -1,4 +1,5 @@
 ---
+archived: "Opiera się na starym poleceniu docker-compose i obrazach Node.js 4–7."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Moje .bash_aliases
 topic: linux

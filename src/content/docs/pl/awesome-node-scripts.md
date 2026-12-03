@@ -1,4 +1,5 @@
 ---
+archived: "Node.js ma już wbudowane setTimeout zwracające Promise."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Przydatne skrypty Node.js
 topic: javascript

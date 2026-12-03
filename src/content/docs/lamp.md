@@ -1,4 +1,5 @@
 ---
+archived: "Built on PHP 5.6–7.1, which are no longer supported."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: LAMP
 topic: docker
@@ -93,5 +94,5 @@ services:
 ### Related content:
 
 *   [My .bash\_aliases](/my-bash-aliases)
-*   [Docker tips](/docker-tips)
+*   [Docker tips](/notes/docker)
 *   [Docker Engine and Docker Compose on Ubuntu 16.04](/docker-engine-and-docker-compose-on-ubuntu-16-04)

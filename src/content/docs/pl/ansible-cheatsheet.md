@@ -1,4 +1,5 @@
 ---
+archived: "Dotyczy Ansible 2.9 i używa starych zmiennych ansible_ssh_*."
 lastUpdated: 2023-04-11T01:08:30+02:00
 title: Ściągawka Ansible
 topic: devops
