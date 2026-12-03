@@ -68,7 +68,7 @@ export default defineConfig({
         pl: { label: 'Polski', lang: 'pl' },
       },
       lastUpdated: true,
-      tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 6 },
+      tableOfContents: false,
       editLink: { baseUrl: 'https://github.com/gander-pages/gander.pl/edit/master/' },
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/gander' },
@@ -86,7 +86,6 @@ export default defineConfig({
       components: {
         Head: './src/components/Head.astro',
         PageTitle: './src/components/PageTitle.astro',
-        PageSidebar: './src/components/PageSidebar.astro',
         SocialIcons: './src/components/SocialIcons.astro',
         Footer: './src/components/Footer.astro',
         Sidebar: './src/components/Sidebar.astro',

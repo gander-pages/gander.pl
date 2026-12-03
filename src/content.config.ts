@@ -41,8 +41,6 @@ export const collections = {
                     'privacyNotice.text': z.string(),
                     'archived.banner': z.string(),
                     'archived.link': z.string(),
-                    'blueskyQr.follow': z.string(),
-                    'blueskyQr.alt': z.string(),
                 })
                 .partial(),
         }),
