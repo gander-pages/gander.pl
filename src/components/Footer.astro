@@ -1,26 +1,13 @@
 ---
-import { Image } from 'astro:assets';
 import Default from '@astrojs/starlight/components/Footer.astro';
-import blueskyQr from '../assets/bluesky-qr.png';
+import BlueskyQr from './BlueskyQr.astro';
 ---
 
 <Default />
 
-<a
-	class="bluesky-qr no-external-icon"
-	href="https://bsky.app/profile/gander.pl"
-	rel="me"
-	data-m:click="action=social;target=bluesky-qr"
->
-	<Image
-		src={blueskyQr}
-		width={160}
-		densities={[1, 2]}
-		alt="QR code linking to the @gander.pl profile on Bluesky"
-		loading="lazy"
-	/>
-	<span>Follow @gander.pl on Bluesky</span>
-</a>
+<div class="footer-qr">
+	<BlueskyQr />
+</div>
 
 <aside class="privacy-notice" aria-label={Astro.locals.t('privacyNotice.label')}>
 	<p>{Astro.locals.t('privacyNotice.text')}</p>
@@ -70,26 +57,15 @@ import blueskyQr from '../assets/bluesky-qr.png';
 			}
 		}
 
-		.bluesky-qr {
-			display: flex;
-			flex-direction: column;
-			align-items: center;
-			gap: 0.5rem;
-			inline-size: fit-content;
-			margin: 2.5rem auto 0;
-			color: var(--sl-color-gray-2);
-			font-size: var(--sl-text-sm);
-			text-decoration: none;
+		.footer-qr {
+			margin-top: 2.5rem;
 		}
 
-		.bluesky-qr:hover,
-		.bluesky-qr:focus-visible {
-			color: var(--sl-color-white);
-		}
-
-		.bluesky-qr img {
-			display: block;
-			block-size: auto;
+		@media (min-width: 72rem) {
+			/* Shown in the right column instead, see PageSidebar.astro. */
+			:global([data-has-toc]) .footer-qr {
+				display: none;
+			}
 		}
 
 		.privacy-notice p {
