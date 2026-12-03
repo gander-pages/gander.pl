@@ -1,0 +1,69 @@
+---
+// Medama click events for every link and switch.
+//
+// The tracker only binds `data-m:click` elements present when it loads, and reads the attribute of the
+// exact element clicked (so a click on an icon inside a link is lost). Hence one hidden element that it
+// binds to, and one delegated listener that fills in the properties and clicks that element.
+---
+
+<span id="click-beacon" hidden data-m:click=""></span>
+
+<script>
+	const beacon = document.getElementById('click-beacon')!;
+
+	// `;` and `=` separate properties in the tracker's format.
+	const clean = (value: string) => value.replace(/[;=\s]+/g, ' ').trim();
+
+	function send(properties: string) {
+		beacon.setAttribute('data-m:click', properties);
+		// Does not bubble: Starlight closes the search dialog on any outside click.
+		beacon.dispatchEvent(new MouseEvent('click'));
+	}
+
+	const track = (action: string, target: string) => send(`action=${action};target=${clean(target)}`);
+
+	// Query strings are dropped: they can hold search terms or tokens.
+	function address({ href }: HTMLAnchorElement) {
+		const url = new URL(href, location.href);
+		if (url.origin === location.origin) return url.pathname + url.hash;
+		return url.protocol.startsWith('http') ? url.origin + url.pathname : url.protocol;
+	}
+
+	function buttonName(button: HTMLElement) {
+		if (button.matches('[data-open-modal]')) return 'search-open';
+		if (button.matches('[data-close-modal]')) return 'search-close';
+		if (button.matches('.sl-menu-button')) return 'menu';
+		if (button.matches('[data-code]')) return 'copy-code';
+		return button.getAttribute('aria-label') || button.title || button.textContent || 'unnamed';
+	}
+
+	function onClick(event: MouseEvent) {
+		// Left and middle button only.
+		if (event.button > 1 || !(event.target instanceof Element)) return;
+		const element = event.target.closest<HTMLElement>('a[href], button, summary');
+		if (!element) return;
+
+		if (element.dataset.track) send(element.dataset.track);
+		else if (element instanceof HTMLAnchorElement) track('link', address(element));
+		// A middle click does nothing on buttons.
+		else if (event.type === 'auxclick') return;
+		else if (element.tagName === 'SUMMARY') {
+			// The group has not toggled yet.
+			const state = element.closest('details')?.open ? 'close' : 'open';
+			send(`action=group;target=${clean(element.textContent ?? '')};state=${state}`);
+		} else track('button', buttonName(element));
+	}
+
+	// Capture phase, so that components stopping propagation are still counted.
+	document.addEventListener('click', onClick, true);
+	document.addEventListener('auxclick', onClick, true);
+	document.addEventListener(
+		'change',
+		({ target }) => {
+			if (target instanceof HTMLSelectElement && target.closest('starlight-theme-select')) {
+				track('theme', target.value);
+			}
+		},
+		true,
+	);
+</script>

@@ -1,8 +1,10 @@
 ---
 import Default from '@astrojs/starlight/components/Footer.astro';
+import ClickTracking from './ClickTracking.astro';
 ---
 
 <Default />
+<ClickTracking />
 
 <aside class="privacy-notice" aria-label={Astro.locals.t('privacyNotice.label')}>
 	<p>{Astro.locals.t('privacyNotice.text')}</p>

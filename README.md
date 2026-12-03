@@ -19,13 +19,15 @@ npm run dev
 
 ## Analytics
 
-Each tracker is added only when its variables are set at build time. On Cloudflare, define them as build variables of the Worker (not runtime variables). `.env` files are not read. Umami counts visits on `gander.pl` only.
+Each tracker is added only when its variables are set at build time. On Cloudflare, define them as build variables of the Worker (not runtime variables). `.env` files are not read. Both trackers count visits on `gander.pl` only (Umami through `data-domains`, Medama because the Worker removes its script elsewhere).
 
 | Variable          | Example                                |
 |-------------------|----------------------------------------|
 | `VITE_UMAMI_SRC`  | `https://cloud.umami.is/script.js`     |
 | `VITE_UMAMI_ID`   | Website ID from the Umami dashboard    |
 | `VITE_MEDAMA_SRC` | `https://medama.gander.tools/script.js` |
+
+With Medama, clicks on links, buttons and sidebar groups, and theme changes, are sent as click events (`src/components/ClickTracking.astro`). Enable "Click Events" in the tracker settings of the Medama dashboard.
 
 ## Feeds
 

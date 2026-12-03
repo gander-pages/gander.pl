@@ -5,7 +5,7 @@ export default {
         const response = await env.ASSETS.fetch(request);
 
         if (response.headers.get("Content-Type")?.includes("text/html")) {
-            return await handleNonceResponse(response);
+            return await handleNonceResponse(response, new URL(request.url).hostname);
         }
 
         return response;
@@ -45,14 +45,21 @@ class NonceHandler {
     }
 }
 
-async function handleNonceResponse(response) {
+async function handleNonceResponse(response, hostname) {
     const nonce = generateNonce();
 
     let newHeaders = new Headers(response.headers);
     newHeaders.set('Reporting-Endpoints', `csp-endpoint="${REPORT_URL}"`)
     newHeaders.set('Content-Security-Policy-Report-Only', `default-src 'self'; script-src 'self' 'unsafe-inline' 'nonce-${nonce}' 'strict-dynamic' 'wasm-unsafe-eval' http: https:; img-src 'self' data: https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'; connect-src 'self' https://medama.gander.tools/ https://gateway.umami.is/; style-src 'self' 'unsafe-inline' 'nonce-${nonce}'; style-src-attr 'unsafe-inline'; require-trusted-types-for 'script'; report-to csp-endpoint; report-uri ${REPORT_URL}`);
 
-    return new HTMLRewriter()
+    const rewriter = new HTMLRewriter();
+
+    // The Medama tracker has no domain filter, so previews and other hosts do not get it at all.
+    if (!OWN_HOSTS.has(hostname)) {
+        rewriter.on('script[src^="https://medama.gander.tools/"]', { element: (element) => element.remove() });
+    }
+
+    return rewriter
         .on('script, style, link[rel="stylesheet"], link[rel="manifest"]', new NonceHandler(nonce))
         .on('a[href^="http://"], a[href^="https://"]', new ExternalLinkHandler())
         .transform(new Response(response.body, {
