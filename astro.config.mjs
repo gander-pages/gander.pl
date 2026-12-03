@@ -102,6 +102,7 @@ export default defineConfig({
           label: 'Projects',
           translations: { pl: 'Projekty' },
           items: [
+            { label: 'OSM Tagging Schema MCP', link: '/projects/osm-tagging-schema-mcp' },
             { label: 'NMS Frigate Calc', translations: { pl: 'NMS: kalkulator fregat' }, link: '/projects/nms-frigate-calc' },
           ],
         },
