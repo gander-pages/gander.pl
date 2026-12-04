@@ -10,11 +10,15 @@ Projekty, nad którymi prace jeszcze trwają. Ich zakres i wybory techniczne mog
 
 ## Claude Hub
 
-Panel do [Claude Code](https://claude.com/product/claude-code), uruchamiający instancje pracujące w trybie Remote Control (RC).
+Panel do [Claude Code](https://claude.com/product/claude-code), uruchamiający zdalne instancje na własnym VPS, w trybie Remote Control (RC).
+I to nie jedną: w jednym panelu może być wiele instancji.
+
+![Panel Claude Hub: formularz uruchamiania instancji z polami projektu, tytułu, typu, odnośników i pierwszego polecenia, nad listą instancji](../assets/claude-hub-panel.png)
+*Zrzut ekranu: panel Claude Hub.*
 
 ## Surreal Locations
 
-Rysowanie mapy na podstawie danych zarejestrowanych przez [FlowTrigger](https://flowtrigger.app/). Bazą danych jest SurrealDB Cloud.
+Rysowanie mapy na podstawie danych zarejestrowanych przez [FlowTrigger](https://flowtrigger.app/). Bazą danych jest [SurrealDB Cloud](https://surrealdb.com/cloud).
 
 ## GitHub Dashboard
 
@@ -22,6 +26,9 @@ Zarządzanie wszystkimi repozytoriami we wszystkich organizacjach w jednym miejs
 
 - spójność danych,
 - masowa akceptacja pull requestów.
+
+![Widok macierzy w GitHub Dashboard: ustawienia repozytoriów obok siebie, z rozpikselowanymi nazwami repozytoriów i częścią kolumn](../assets/github-dashboard-matrix.png)
+*Zrzut ekranu: widok macierzy w GitHub Dashboard.*
 
 ## TagInfo Vector DB
 
@@ -35,7 +42,7 @@ rozważany jest też [SurrealDB](https://surrealdb.com/).
 ręcznego przepisania każdej pozycji do `composer.json`, a wpisy, które nie są już potrzebne (naprawione podatności,
 pakiety już nieporzucone lub odinstalowane), zostają tam na zawsze. Ten projekt ma to rozwiązać.
 
-## Overpass MCP (nazwa robocza)
+## Overpass MCP
 
 Nienazwany jeszcze serwer MCP, który pośredniczy między agentami AI a [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API),
 z którego korzysta [Overpass Turbo](https://overpass-turbo.eu/), ponieważ bezpośrednie połączenia od AI są odrzucane.

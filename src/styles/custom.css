@@ -60,3 +60,21 @@ li:has(> a.sidebar-divider) {
 	padding-top: 0.5rem;
 	border-top: 1px solid var(--sl-color-hairline);
 }
+
+/* Captioned image: an image and an italic line below it, in the same Markdown paragraph. */
+.sl-markdown-content p > img:first-child:has(+ em:last-child) {
+	border: 1px solid var(--sl-color-gray-5);
+	border-radius: 0.5rem;
+}
+
+.sl-markdown-content p > img:first-child + em:last-child {
+	display: block;
+	margin-top: 0.5rem;
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-gray-3);
+}
+
+/* The Claude Hub screenshot is a narrow mobile view, too tall at its full width. */
+.sl-markdown-content img[src*='claude-hub-panel'] {
+	width: 20rem;
+}

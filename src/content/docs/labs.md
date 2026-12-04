@@ -10,11 +10,15 @@ Projects that are still in progress. Their scope and technical choices may chang
 
 ## Claude Hub
 
-A panel for [Claude Code](https://claude.com/product/claude-code) that starts instances running in Remote Control (RC) mode.
+A panel for [Claude Code](https://claude.com/product/claude-code) that starts remote instances on your own VPS, in Remote Control (RC) mode.
+Not just one: a single panel can hold many instances.
+
+![Claude Hub panel: a form for starting an instance, with project, title, type, references and first prompt, above the list of instances](./assets/claude-hub-panel.png)
+*Screenshot: the Claude Hub panel.*
 
 ## Surreal Locations
 
-Drawing a map from the data recorded by [FlowTrigger](https://flowtrigger.app/). The database is SurrealDB Cloud.
+Drawing a map from the data recorded by [FlowTrigger](https://flowtrigger.app/). The database is [SurrealDB Cloud](https://surrealdb.com/cloud).
 
 ## GitHub Dashboard
 
@@ -22,6 +26,9 @@ All-in-one management of every repository in every organization:
 
 - keeping the repositories consistent,
 - approving pull requests in bulk.
+
+![GitHub Dashboard matrix view: repository settings compared side by side, with repository names and some columns pixelated](./assets/github-dashboard-matrix.png)
+*Screenshot: the GitHub Dashboard matrix view.*
 
 ## TagInfo Vector DB
 
@@ -35,7 +42,7 @@ related to the [OSM Tagging Schema MCP](/projects/osm-tagging-schema-mcp). The d
 every item into `composer.json` by hand, and entries that are no longer needed (fixed advisories, packages that are
 no longer abandoned or installed) stay there forever. This project is meant to solve that.
 
-## Overpass MCP (working title)
+## Overpass MCP
 
 An MCP server, not named yet, that sits between AI agents and the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API)
 used by [Overpass Turbo](https://overpass-turbo.eu/), because direct connections from AI are rejected.
