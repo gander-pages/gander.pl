@@ -1,9 +1,9 @@
 ---
-lastUpdated: 2026-12-04T13:20:00+01:00
+lastUpdated: 2026-12-04T15:07:00+01:00
 title: ⚗️ Gander Labs
-description: "Projekty w trakcie: Claude Hub, Surreal Locations, GitHub Dashboard, TagInfo Vector DB, Composer Audit Ignore i Overpass MCP."
+description: "Projekty w trakcie: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, TagInfo Vector DB, Composer Audit Ignore i Overpass MCP."
 topic: misc
-tags: [labs, mcp, overpass, projects, claude code, surrealdb, github, osm, taginfo, composer]
+tags: [labs, mcp, overpass, projects, claude code, cloudflare, pushover, surrealdb, github, osm, taginfo, composer]
 ---
 
 Projekty, nad którymi prace jeszcze trwają. Ich zakres i wybory techniczne mogą się zmienić.
@@ -15,6 +15,18 @@ I to nie jedną: w jednym panelu może być wiele instancji.
 
 ![Panel Claude Hub: formularz uruchamiania instancji z polami projektu, tytułu, typu, odnośników i pierwszego polecenia, nad listą instancji](../assets/claude-hub-panel.png)
 *Zrzut ekranu: panel Claude Hub.*
+
+## Claude Ping Pong
+
+[Cloudflare Email Worker](https://developers.cloudflare.com/email-routing/email-workers/), który wyciąga magic link z e-maila
+logowania do Claude i wysyła go na telefon przez [Pushover](https://pushover.net/). Przychodzi e-mail (*ping!*), wychodzi
+powiadomienie push (*pong!*).
+
+Poczta nigdy nie ginie: wszystko, czego nie udało się dostarczyć przez Pushover, trafia na zapasową skrzynkę.
+Projekt nie uruchamia instancji Claude Code ani nimi nie zarządza.
+
+W planach: powiadomienia nie tylko przez Pushover, z użyciem [Shoutrrr](https://github.com/nicholas-fedor/shoutrrr) lub
+[Apprise](https://github.com/caronc/apprise).
 
 ## Surreal Locations
 
