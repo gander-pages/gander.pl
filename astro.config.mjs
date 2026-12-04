@@ -106,6 +106,11 @@ export default defineConfig({
           items: [
             { label: 'OSM Tagging Schema MCP', link: '/projects/osm-tagging-schema-mcp' },
             { label: 'NMS Frigate Calc', translations: { pl: 'NMS: kalkulator fregat' }, link: '/projects/nms-frigate-calc' },
+            // A link with the sidebar-divider class gets a line above it: it sets the sub-sites apart from the projects, and the remote desktop guides from the sub-sites.
+            { label: 'Geocaching', link: 'https://geocaching.gander.pl/', attrs: { class: 'sidebar-divider' } },
+            { label: 'OpenStreetMap', link: 'https://openstreetmap.gander.pl/' },
+            { label: 'Google Remote', link: 'https://google-chrome-remote-desktop.gander.pl/', attrs: { class: 'sidebar-divider' } },
+            { label: 'RustDesk Remote', link: 'https://rust-desk-remote-desktop.gander.pl/' },
           ],
         },
         {
@@ -158,20 +163,6 @@ export default defineConfig({
             { label: 'Windows', link: '/notes/windows' },
             { label: 'OpenStreetMap', link: '/notes/openstreetmap' },
             { label: 'Snippets', translations: { pl: 'Fragmenty kodu' }, link: '/notes/snippets' },
-            {
-              label: 'Remote desktop',
-              translations: { pl: 'Zdalny pulpit' },
-              items: [
-                {
-                  label: 'Google Chrome',
-                  link: 'https://google-chrome-remote-desktop.gander.pl/',
-                },
-                {
-                  label: 'RustDesk',
-                  link: 'https://rust-desk-remote-desktop.gander.pl/',
-                },
-              ],
-            },
           ],
         },
         { label: 'Archived', translations: { pl: 'Archiwum' }, link: '/archived' },
