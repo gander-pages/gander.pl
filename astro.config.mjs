@@ -105,6 +105,7 @@ export default defineConfig({
           translations: { pl: 'Projekty' },
           items: [
             { label: 'OSM Tagging Schema MCP', link: '/projects/osm-tagging-schema-mcp' },
+            { label: 'OSM Overpass MCP', link: '/projects/osm-overpass-mcp' },
             { label: 'NMS Frigate Calc', translations: { pl: 'NMS: kalkulator fregat' }, link: '/projects/nms-frigate-calc' },
             // A link with the sidebar-divider class gets a line above it: it sets the sub-sites apart from the projects, and the remote desktop guides from the sub-sites.
             { label: 'Geocaching', link: 'https://geocaching.gander.pl/', attrs: { class: 'sidebar-divider' } },

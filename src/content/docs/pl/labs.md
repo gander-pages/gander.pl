@@ -1,9 +1,9 @@
 ---
 lastUpdated: 2026-12-04T15:07:00+01:00
 title: ⚗️ Gander Labs
-description: "Projekty w trakcie: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, TagInfo Vector DB, Composer Audit Ignore i Overpass MCP."
+description: "Projekty w trakcie: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, TagInfo Vector DB i Composer Audit Ignore."
 topic: misc
-tags: [labs, mcp, overpass, projects, claude code, cloudflare, pushover, surrealdb, github, osm, taginfo, composer]
+tags: [labs, mcp, projects, claude code, cloudflare, pushover, surrealdb, github, osm, taginfo, composer]
 ---
 
 Projekty, nad którymi prace jeszcze trwają. Ich zakres i wybory techniczne mogą się zmienić.
@@ -53,8 +53,3 @@ rozważany jest też [SurrealDB](https://surrealdb.com/).
 `composer audit` zgłasza ostrzeżenia bezpieczeństwa i porzucone pakiety. Wyciszenie tych, które akceptujesz, wymaga
 ręcznego przepisania każdej pozycji do `composer.json`, a wpisy, które nie są już potrzebne (naprawione podatności,
 pakiety już nieporzucone lub odinstalowane), zostają tam na zawsze. Ten projekt ma to rozwiązać.
-
-## Overpass MCP
-
-Nienazwany jeszcze serwer MCP, który pośredniczy między agentami AI a [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API),
-z którego korzysta [Overpass Turbo](https://overpass-turbo.eu/), ponieważ bezpośrednie połączenia od AI są odrzucane.
