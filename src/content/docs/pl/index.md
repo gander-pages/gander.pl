@@ -50,15 +50,29 @@ Ta strona powstała jako miejsce, w którym spisuję istotne notatki i rozwiąza
   <a href="https://github.com/diff-voyager" target="_blank" rel="noopener" data-m:click="action=org;org=diff-voyager"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/diff-voyager.svg" alt="Diff Voyager" width="100" height="100"></a>
 </div>
 
-## Mój symbol
+## Mój awatar i mój symbol
 
 <div class="symbols not-content">
-  <img src="/assets/gander-duck.svg" alt="Żółta kaczuszka, mój awatar" width="96" height="96">
+  <img src="/assets/gander-duck.svg" alt="Żółta gumowa kaczuszka, mój awatar" width="96" height="96">
   <span class="gander-sign" role="img" aria-label="Mój znaczek"></span>
 </div>
 
-Od około 10 lat moim oficjalnym awatarem jest żółta kaczuszka. Gdy jednak chcę się gdzieś podpisać symbolem, rysuję ten drugi znak.
+### Awatar: żółta gumowa kaczuszka
 
-Rysuję go, odkąd pamiętam. Wymyśliłem go sam, nigdzie indziej na niego nie trafiłem i nie znalazłem, żeby cokolwiek znaczył. Pytałem o to nawet AI. To po prostu mój podpis bez inicjałów.
+Żółta gumowa kaczuszka jest moim oficjalnym awatarem od 2012 roku. To nawiązanie do metody, którą zna wielu programistów.
 
-Widniał na moim pierwszym logu geocachingowym, a zdjęcia będzie można zobaczyć na <a href="https://geocaching.gander.pl/pl/first-log" target="_blank" rel="noopener">stronie poświęconej geocachingowi</a> (w budowie).
+:::note[Definicja: metoda gumowej kaczuszki]
+Sposób na szukanie błędów (ang. <a href="https://pl.wikipedia.org/wiki/Metoda_gumowej_kaczuszki" target="_blank" rel="noopener">rubber duck debugging</a>): tłumaczysz problem na głos, krok po kroku, komuś lub czemuś, choćby gumowej kaczce na biurku. Żeby to zrobić, musisz uporządkować myśli i nazwać swoje założenia, a wtedy często sam zauważasz błąd. Słuchacz nie musi nic odpowiadać ani nawet rozumieć kodu.
+:::
+
+Pomysł na ten awatar przyszedł, gdy kilka razy z rzędu ktoś tłumaczył mi swój problem programistyczny i w trakcie opowiadania sam znajdował rozwiązanie. Poza zadawaniem pytań nie byłem właściwie potrzebny. Tak narodziła się kaczuszka.
+
+Sam obrazek to zapomniana, wolna do użytku grafika. Przerobiłem tę grafikę na 32 warianty kolorystyczne, które służą jako awatary moich przestrzeni na GitHubie.
+
+### Symbol: podpis bez inicjałów
+
+Drugi znak to mój trochę tajemniczy podpis, bez inicjałów. Wymyśliłem go dawno temu i od tamtej pory czasami go używam, a ostatnio postanowiłem używać go częściej.
+
+Nigdzie indziej na niego nie trafiłem i nie znalazłem, żeby cokolwiek znaczył. Pytałem o to nawet AI.
+
+Widnieje też na moim <a href="https://geocaching.gander.pl/pl/first-log" target="_blank" rel="noopener">pierwszym logu geocachingowym</a>.
