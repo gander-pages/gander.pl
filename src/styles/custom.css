@@ -53,3 +53,10 @@
 	background-color: var(--sl-color-white);
 	mask: url('/assets/gander-sign.svg') no-repeat center / contain;
 }
+
+/* Sidebar: a link with the `sidebar-divider` class starts a new block, separated by a thin line. */
+li:has(> a.sidebar-divider) {
+	margin-top: 0.5rem;
+	padding-top: 0.5rem;
+	border-top: 1px solid var(--sl-color-hairline);
+}
