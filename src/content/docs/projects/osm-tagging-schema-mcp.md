@@ -25,10 +25,10 @@ Add the server to Claude Code:
 
 ```bash
 # npx
-claude mcp add --transport stdio osm-tagging-schema -- npx -y @gander-tools/osm-tagging-schema-mcp
+claude mcp add --transport stdio osm-tagging-schema -- npx -y @gander-mcp/osm-tagging-schema-mcp
 
 # Docker
-claude mcp add --transport stdio osm-tagging-schema -- docker run -i --rm ghcr.io/gander-tools/osm-tagging-schema-mcp:latest
+claude mcp add --transport stdio osm-tagging-schema -- docker run -i --rm ghcr.io/gander-mcp/osm-tagging-schema-mcp:latest
 ```
 
 ## Status
@@ -37,6 +37,8 @@ This is a proof of concept. It works well for format conversion, comparing tag s
 and values, and validating popular tags. It is weak at detecting deprecated tags and at search
 (typos, multiple words, keys with a colon). See the
 [limitations of each tool](https://github.com/gander-mcp/osm-tagging-schema-mcp#what-works-and-what-doesnt).
+
+A proof of concept of a new approach to this server is in progress. There is no release date yet.
 
 ## Source code
 
