@@ -1,9 +1,9 @@
 ---
 lastUpdated: 2026-12-04T15:07:00+01:00
 title: ⚗️ Gander Labs
-description: "Projects in progress: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, TagInfo Vector DB, Composer Audit Ignore and an Overpass MCP."
+description: "Projects in progress: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, TagInfo Vector DB and Composer Audit Ignore."
 topic: misc
-tags: [labs, mcp, overpass, projects, claude code, cloudflare, pushover, surrealdb, github, osm, taginfo, composer]
+tags: [labs, mcp, projects, claude code, cloudflare, pushover, surrealdb, github, osm, taginfo, composer]
 ---
 
 Projects that are still in progress. Their scope and technical choices may change.
@@ -53,8 +53,3 @@ related to the [OSM Tagging Schema MCP](/projects/osm-tagging-schema-mcp). The d
 `composer audit` reports security advisories and abandoned packages. Silencing the ones you accept means copying
 every item into `composer.json` by hand, and entries that are no longer needed (fixed advisories, packages that are
 no longer abandoned or installed) stay there forever. This project is meant to solve that.
-
-## Overpass MCP
-
-An MCP server, not named yet, that sits between AI agents and the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API)
-used by [Overpass Turbo](https://overpass-turbo.eu/), because direct connections from AI are rejected.
