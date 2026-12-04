@@ -6,8 +6,6 @@ topic: osm
 tags: [osm, openstreetmap, mcp, ai, llm, tagging, schema]
 ---
 
-[osm-tagging-schema-mcp](https://github.com/gander-mcp/osm-tagging-schema-mcp)
-
 ## Opis
 
 Serwer [Model Context Protocol](https://modelcontextprotocol.io), który daje agentom AI dostęp do schematu
@@ -32,14 +30,14 @@ claude mcp add --transport stdio osm-tagging-schema -- npx -y @gander-mcp/osm-ta
 claude mcp add --transport stdio osm-tagging-schema -- docker run -i --rm ghcr.io/gander-mcp/osm-tagging-schema-mcp:latest
 ```
 
-## Status
-
+:::caution[Status]
 To proof of concept. Dobrze sprawdza się w konwersji formatów, porównywaniu zestawów tagów, odczycie
 presetów i wartości oraz walidacji popularnych tagów. Słabo wykrywa przestarzałe tagi i słabo wyszukuje
 (literówki, wiele słów, klucze z dwukropkiem). Zobacz
 [ograniczenia poszczególnych narzędzi](https://github.com/gander-mcp/osm-tagging-schema-mcp#what-works-and-what-doesnt).
 
 Trwają prace nad proof of concept nowej koncepcji tego serwera. Terminu wydania jeszcze nie ma.
+:::
 
 ## Kod źródłowy
 
