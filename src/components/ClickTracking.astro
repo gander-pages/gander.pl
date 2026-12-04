@@ -57,13 +57,4 @@
 	// Capture phase, so that components stopping propagation are still counted.
 	document.addEventListener('click', onClick, true);
 	document.addEventListener('auxclick', onClick, true);
-	document.addEventListener(
-		'change',
-		({ target }) => {
-			if (target instanceof HTMLSelectElement && target.closest('starlight-theme-select')) {
-				track('theme', target.value);
-			}
-		},
-		true,
-	);
 </script>
