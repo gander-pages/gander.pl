@@ -115,6 +115,7 @@ export default defineConfig({
           ],
         },
         { label: '⚗️ Gander Labs', link: '/labs' },
+        { label: 'Recommended software', translations: { pl: 'Polecane oprogramowanie' }, link: '/software' },
         {
           label: 'Articles',
           translations: { pl: 'Artykuły' },
