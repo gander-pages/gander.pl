@@ -97,6 +97,7 @@ export default defineConfig({
         Footer: './src/components/Footer.astro',
         Sidebar: './src/components/Sidebar.astro',
         LanguageSelect: './src/components/LanguageSelect.astro',
+        ThemeSelect: './src/components/ThemeSelect.astro',
       },
       sidebar: [
         {
