@@ -113,7 +113,7 @@ export default defineConfig({
             { label: 'RustDesk Remote', link: 'https://rust-desk-remote-desktop.gander.pl/' },
           ],
         },
-        { label: 'Gander Labs', link: '/labs' },
+        { label: '⚗️ Gander Labs', link: '/labs' },
         {
           label: 'Articles',
           translations: { pl: 'Artykuły' },

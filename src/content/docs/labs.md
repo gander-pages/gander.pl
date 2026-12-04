@@ -1,6 +1,6 @@
 ---
 lastUpdated: 2026-12-04T13:20:00+01:00
-title: Gander Labs
+title: ⚗️ Gander Labs
 description: "Projects in progress: Claude Hub, Surreal Locations, GitHub Dashboard, TagInfo Vector DB, Composer Audit Ignore and an Overpass MCP."
 topic: misc
 tags: [labs, mcp, overpass, projects, claude code, surrealdb, github, osm, taginfo, composer]
