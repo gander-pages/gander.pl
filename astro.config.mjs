@@ -121,6 +121,7 @@ export default defineConfig({
             { label: 'Hype Driven Development', link: '/articles/hype-driven-development' },
             { label: '/.well-known/ in practice', translations: { pl: '/.well-known/ w praktyce' }, link: '/articles/well-known-uris' },
             { label: 'Claude Code LSP plugins', translations: { pl: 'Wtyczki LSP do Claude Code' }, link: '/articles/claude-code-lsp-plugins' },
+            { label: 'Organic Maps', translations: { pl: 'Organic Maps' }, link: '/articles/organic-maps' },
           ],
         },
         {
