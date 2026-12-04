@@ -1,9 +1,9 @@
 ---
-lastUpdated: 2026-12-04T13:20:00+01:00
+lastUpdated: 2026-12-04T15:07:00+01:00
 title: ⚗️ Gander Labs
-description: "Projects in progress: Claude Hub, Surreal Locations, GitHub Dashboard, TagInfo Vector DB, Composer Audit Ignore and an Overpass MCP."
+description: "Projects in progress: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, TagInfo Vector DB, Composer Audit Ignore and an Overpass MCP."
 topic: misc
-tags: [labs, mcp, overpass, projects, claude code, surrealdb, github, osm, taginfo, composer]
+tags: [labs, mcp, overpass, projects, claude code, cloudflare, pushover, surrealdb, github, osm, taginfo, composer]
 ---
 
 Projects that are still in progress. Their scope and technical choices may change.
@@ -15,6 +15,18 @@ Not just one: a single panel can hold many instances.
 
 ![Claude Hub panel: a form for starting an instance, with project, title, type, references and first prompt, above the list of instances](./assets/claude-hub-panel.png)
 *Screenshot: the Claude Hub panel.*
+
+## Claude Ping Pong
+
+A [Cloudflare Email Worker](https://developers.cloudflare.com/email-routing/email-workers/) that takes the magic link out of a Claude
+sign-in email and sends it to your phone through [Pushover](https://pushover.net/). An email comes in (*ping!*), a push notification
+goes out (*pong!*).
+
+Mail is never dropped: anything that is not delivered through Pushover is forwarded to a fallback mailbox.
+It does not run or manage Claude Code instances.
+
+Planned: notifications beyond Pushover, through [Shoutrrr](https://github.com/nicholas-fedor/shoutrrr) or
+[Apprise](https://github.com/caronc/apprise).
 
 ## Surreal Locations
 
