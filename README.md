@@ -29,6 +29,8 @@ Each tracker is added only when its variables are set at build time. On Cloudfla
 
 With Medama, clicks on links, buttons and sidebar groups, and theme changes, are sent as click events (`src/components/ClickTracking.astro`). Enable "Click Events" in the tracker settings of the Medama dashboard.
 
+Every page shows a privacy notice bar at the bottom (`src/components/Footer.astro`). Its text is under the `privacyNotice.*` keys in `src/content/i18n/`.
+
 ## Feeds
 
 | Format        | English      | Polish          |
