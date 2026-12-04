@@ -50,15 +50,29 @@ I started this site as a place to write down important notes and solutions to pr
   <a href="https://github.com/diff-voyager" class="no-external-icon" data-m:click="action=org;org=diff-voyager"><img src="https://raw.githubusercontent.com/gander/gander/master/assets/tiles/diff-voyager.svg" alt="Diff Voyager" width="100" height="100"></a>
 </div>
 
-## My symbol
+## My avatar and my symbol
 
 <div class="symbols not-content">
-  <img src="/assets/gander-duck.svg" alt="Yellow duck, my avatar" width="96" height="96">
+  <img src="/assets/gander-duck.svg" alt="Yellow rubber duck, my avatar" width="96" height="96">
   <span class="gander-sign" role="img" aria-label="My signature mark"></span>
 </div>
 
-The yellow duck has been my official avatar for about 10 years. But when I want to sign something with a symbol, I draw the other one.
+### The avatar: a yellow rubber duck
 
-I have been drawing it for as long as I can remember. I made it up myself, I have never come across it anywhere else and I have not found that it means anything. I even asked AI. It is simply my signature without initials.
+A yellow rubber duck has been my official avatar since 2012. It refers to a method many programmers know.
 
-It appeared on my first geocaching log; photos will be available on <a href="https://geocaching.gander.pl/first-log">my geocaching site</a> (under construction).
+:::note[Definition: rubber duck debugging]
+A way of finding bugs (<a href="https://en.wikipedia.org/wiki/Rubber_duck_debugging">rubber duck debugging</a>): you explain the problem out loud, step by step, to someone or something, even a rubber duck on your desk. To do that you have to put your thoughts in order and state your assumptions, and then you often spot the mistake yourself. The listener does not have to answer or even understand the code.
+:::
+
+The idea for this avatar came after several times in a row when people were explaining a programming problem to me and found the solution while describing it. Apart from asking questions, I was hardly needed. That is how the duck was born.
+
+The picture itself is a forgotten, free-to-use image. I turned the picture into 32 color variants, which serve as avatars of my GitHub spaces.
+
+### The symbol: a signature without initials
+
+The other mark is my somewhat mysterious signature, without initials. I made it up a long time ago and have used it now and then ever since, and recently I decided to use it more often.
+
+I have never come across it anywhere else and I have not found that it means anything. I even asked AI.
+
+It also appears on my <a href="https://geocaching.gander.pl/first-log">first geocaching log</a>.
