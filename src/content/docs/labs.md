@@ -45,7 +45,7 @@ All-in-one management of every repository in every organization:
 ## TagInfo Vector DB
 
 Vectorization of the data from [Taginfo](https://taginfo.openstreetmap.org/) and the [OpenStreetMap Wiki](https://wiki.openstreetmap.org/),
-related to the [OSM Tagging Schema MCP](/projects/osm-tagging-schema-mcp). The database is [sqlite-vec](https://github.com/asg017/sqlite-vec);
+related to the [OSM Tagging Schema MCP](/projects/openstreetmap). The database is [sqlite-vec](https://github.com/asg017/sqlite-vec);
 [SurrealDB](https://surrealdb.com/) is also being considered.
 
 ## Composer Audit Ignore
