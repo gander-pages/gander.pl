@@ -45,7 +45,7 @@ Zarządzanie wszystkimi repozytoriami we wszystkich organizacjach w jednym miejs
 ## TagInfo Vector DB
 
 Wektoryzacja danych z [Taginfo](https://taginfo.openstreetmap.org/) i [Wiki OpenStreetMap](https://wiki.openstreetmap.org/),
-powiązana z [OSM Tagging Schema MCP](/pl/projects/osm-tagging-schema-mcp). Bazą danych jest [sqlite-vec](https://github.com/asg017/sqlite-vec);
+powiązana z [OSM Tagging Schema MCP](/pl/projects/openstreetmap). Bazą danych jest [sqlite-vec](https://github.com/asg017/sqlite-vec);
 rozważany jest też [SurrealDB](https://surrealdb.com/).
 
 ## Composer Audit Ignore

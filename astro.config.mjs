@@ -104,12 +104,10 @@ export default defineConfig({
           label: 'Projects',
           translations: { pl: 'Projekty' },
           items: [
-            { label: 'OSM Tagging Schema MCP', link: '/projects/osm-tagging-schema-mcp' },
-            { label: 'OSM Overpass MCP', link: '/projects/osm-overpass-mcp' },
+            { label: 'OpenStreetMap', link: '/projects/openstreetmap' },
             { label: 'NMS Frigate Calc', translations: { pl: 'NMS: kalkulator fregat' }, link: '/projects/nms-frigate-calc' },
             // A link with the sidebar-divider class gets a line above it: it sets the sub-sites apart from the projects, and the remote desktop guides from the sub-sites.
             { label: 'Geocaching', link: 'https://geocaching.gander.pl/', attrs: { class: 'sidebar-divider' } },
-            { label: 'OpenStreetMap', link: 'https://openstreetmap.gander.pl/' },
             { label: 'Google Remote', link: 'https://google-chrome-remote-desktop.gander.pl/', attrs: { class: 'sidebar-divider' } },
             { label: 'RustDesk Remote', link: 'https://rust-desk-remote-desktop.gander.pl/' },
           ],
