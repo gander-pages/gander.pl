@@ -100,20 +100,36 @@ export default defineConfig({
         ThemeSelect: './src/components/ThemeSelect.astro',
       },
       sidebar: [
+        { label: 'About me', translations: { pl: 'O mnie' }, link: '/' },
         {
           label: 'Projects',
           translations: { pl: 'Projekty' },
           items: [
-            { label: 'OpenStreetMap', link: '/projects/openstreetmap' },
             { label: 'NMS Frigate Calc', translations: { pl: 'NMS: kalkulator fregat' }, link: '/projects/nms-frigate-calc' },
-            // A link with the sidebar-divider class gets a line above it: it sets the sub-sites apart from the projects, and the remote desktop guides from the sub-sites.
-            { label: 'Geocaching', link: 'https://geocaching.gander.pl/', attrs: { class: 'sidebar-divider' } },
+            {
+              label: 'OpenStreetMap',
+              items: [
+                // src/routeData.ts points these at the /pl/ pages on Polish pages.
+                { label: 'OSM Tagging Schema MCP', link: 'https://openstreetmap.gander.pl/projects/osm-tagging-schema-mcp/' },
+                { label: 'OSM Overpass MCP', link: 'https://openstreetmap.gander.pl/projects/osm-overpass-mcp/' },
+                { label: 'OSM Helper', link: 'https://openstreetmap.gander.pl/projects/osm-helper/' },
+              ],
+            },
+            { label: '⚗️ Gander Labs 🧪', link: '/labs', attrs: { class: 'sidebar-labs' } },
+          ],
+        },
+        {
+          label: 'My Other Sites',
+          translations: { pl: 'Moje inne strony' },
+          items: [
+            { label: 'Geocaching', link: 'https://geocaching.gander.pl/', attrs: { class: 'sidebar-mine' } },
+            { label: 'OpenStreetMap', link: 'https://openstreetmap.gander.pl/', attrs: { class: 'sidebar-mine' } },
+            // A link with the sidebar-divider class gets a line above it: it sets the remote desktop guides apart from the other sites.
             { label: 'Google Remote', link: 'https://google-chrome-remote-desktop.gander.pl/', attrs: { class: 'sidebar-divider' } },
             { label: 'RustDesk Remote', link: 'https://rust-desk-remote-desktop.gander.pl/' },
           ],
         },
-        { label: '⚗️ Gander Labs', link: '/labs' },
-        { label: 'Recommended software', translations: { pl: 'Polecane oprogramowanie' }, link: '/software' },
+        { label: 'Recommended software', translations: { pl: 'Polecane oprogramowanie' }, link: '/software', attrs: { class: 'sidebar-software' } },
         {
           label: 'Articles',
           translations: { pl: 'Artykuły' },

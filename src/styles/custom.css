@@ -59,6 +59,54 @@ li:has(> a.sidebar-divider) {
 	border-top: 1px solid var(--sl-color-hairline);
 }
 
+/* Sidebar: Gander Labs is purple, bold monospace, centered. The current page keeps Starlight's highlight colors. */
+a.sidebar-labs {
+	font-family: var(--__sl-font-mono);
+	font-weight: 700;
+	text-align: center;
+	margin-block: 0.5rem;
+	border: 1px solid var(--sl-color-purple);
+	border-radius: 999px;
+}
+
+a.sidebar-labs:not([aria-current='page']) {
+	color: var(--sl-color-purple-high);
+	background-color: var(--sl-color-purple-low);
+}
+
+/* Sidebar: a frame around the OpenStreetMap projects group. Starlight groups take no class, so match it by its links. */
+details:has(> ul > li > a[href*='openstreetmap.gander.pl/'][href*='projects/']) {
+	margin-block: 0.5rem;
+	padding: 0.25rem 0.5rem;
+	border: 1px solid #2e7d32;
+	border-radius: 0.75rem;
+}
+
+/* Sidebar: Recommended software has a blue frame and no bold. */
+a.sidebar-software {
+	font-weight: 400;
+	margin-block: 0.5rem;
+	border: 1px solid var(--sl-color-blue);
+	border-radius: 999px;
+}
+
+a.sidebar-software:not([aria-current='page']) {
+	color: var(--sl-color-blue-high);
+}
+
+/* Sidebar: "Profile **Name**". Labels are plain text, so the regular-weight prefix is added here and only the name is bold. */
+a.sidebar-mine > span {
+	font-weight: 700;
+}
+
+a.sidebar-mine::before {
+	content: 'Profile\a0';
+}
+
+a.sidebar-mine:lang(pl)::before {
+	content: 'Profil\a0';
+}
+
 /* Captioned image: an image and an italic line below it, in the same Markdown paragraph. */
 .sl-markdown-content p > img:first-child:has(+ em:last-child) {
 	border: 1px solid var(--sl-color-gray-5);
