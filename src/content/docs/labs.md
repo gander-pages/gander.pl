@@ -1,12 +1,15 @@
 ---
-lastUpdated: 2026-12-04T15:07:00+01:00
+lastUpdated: 2026-12-07T12:05:00+01:00
 title: ⚗️ Gander Labs
 description: "Projects in progress: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, TagInfo Vector DB and Composer Audit Ignore."
 topic: misc
 tags: [labs, mcp, projects, claude code, cloudflare, pushover, surrealdb, github, osm, taginfo, composer]
 ---
 
-Projects that are still in progress. Their scope and technical choices may change.
+These are my closed experiments. For now I use them only privately; some of them <u>**may**</u> be published one day, but I make
+no promises. I describe them here anyway, because I like to show off that they exist.
+
+Work on them is still in progress, so their scope and technical choices may change.
 
 ## Claude Hub
 
