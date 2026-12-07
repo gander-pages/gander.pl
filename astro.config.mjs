@@ -76,7 +76,7 @@ export default defineConfig({
       },
       lastUpdated: true,
       tableOfContents: false,
-      editLink: { baseUrl: 'https://github.com/gander-pages/gander.pl/edit/master/' },
+      editLink: { baseUrl: 'https://github.com/gander-pages/gander.pl/edit/main/' },
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/gander' },
         { icon: 'stackOverflow', label: 'Stack Overflow', href: 'https://stackoverflow.com/users/4559414/gander' },
