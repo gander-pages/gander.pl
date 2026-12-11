@@ -1,7 +1,7 @@
 ---
-lastUpdated: 2026-12-07T12:05:00+01:00
+lastUpdated: 2026-12-11T15:30:00+01:00
 title: ⚗️ Gander Labs
-description: "Projects in progress: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, TagInfo Vector DB and Composer Audit Ignore."
+description: "Projects in progress: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, GitHub Viewer, TagInfo Vector DB and Composer Audit Ignore."
 topic: misc
 tags: [labs, mcp, projects, claude code, cloudflare, pushover, surrealdb, github, osm, taginfo, composer]
 ---
@@ -44,6 +44,22 @@ All-in-one management of every repository in every organization:
 
 ![GitHub Dashboard matrix view: repository settings compared side by side, with repository names and some columns pixelated](./assets/github-dashboard-matrix.png)
 *Screenshot: the GitHub Dashboard matrix view.*
+
+## GitHub Viewer
+
+A read-only view of the open pull requests across every organization, written from scratch (not a continuation of GitHub Dashboard)
+and deployed as a [Cloudflare Worker](https://developers.cloudflare.com/workers/).
+
+- one [fine-grained personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
+  per organization, with only the read-only *Pull requests* permission,
+- the tokens can do nothing but read, so a leak is not catastrophic and nothing can be broken with them,
+- only pull requests are shown, and only their titles.
+
+![GitHub Viewer on a wide screen: a sidebar with repositories and organizations, and open pull requests grouped by repository](./assets/github-viewer-desktop.png)
+*Screenshot: GitHub Viewer v0.1.0 on a wide screen.*
+
+![GitHub Viewer on a narrow screen: the same lists stacked in one column](./assets/github-viewer-mobile.png)
+*Screenshot: GitHub Viewer v0.1.0 on a narrow screen.*
 
 ## TagInfo Vector DB
 

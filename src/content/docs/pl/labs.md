@@ -1,7 +1,7 @@
 ---
-lastUpdated: 2026-12-07T12:05:00+01:00
+lastUpdated: 2026-12-11T15:30:00+01:00
 title: ⚗️ Gander Labs
-description: "Projekty w trakcie: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, TagInfo Vector DB i Composer Audit Ignore."
+description: "Projekty w trakcie: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, GitHub Viewer, TagInfo Vector DB i Composer Audit Ignore."
 topic: misc
 tags: [labs, mcp, projects, claude code, cloudflare, pushover, surrealdb, github, osm, taginfo, composer]
 ---
@@ -44,6 +44,22 @@ Zarządzanie wszystkimi repozytoriami we wszystkich organizacjach w jednym miejs
 
 ![Widok macierzy w GitHub Dashboard: ustawienia repozytoriów obok siebie, z rozpikselowanymi nazwami repozytoriów i częścią kolumn](../assets/github-dashboard-matrix.png)
 *Zrzut ekranu: widok macierzy w GitHub Dashboard.*
+
+## GitHub Viewer
+
+Widok tylko do odczytu otwartych pull requestów ze wszystkich organizacji, napisany od zera (to nie kontynuacja GitHub Dashboard)
+i wdrożony jako [Cloudflare Worker](https://developers.cloudflare.com/workers/).
+
+- jeden [fine-grained personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
+  na organizację, z samym uprawnieniem *Pull requests* tylko do odczytu,
+- tokeny niczego nie potrafią poza odczytem, więc ich wyciek nie jest katastrofalny i nic nimi nie da się zepsuć,
+- widać wyłącznie pull requesty, i to tylko ich tytuły.
+
+![GitHub Viewer na szerokim ekranie: panel boczny z repozytoriami i organizacjami oraz otwarte pull requesty pogrupowane według repozytoriów](../assets/github-viewer-desktop.png)
+*Zrzut ekranu: GitHub Viewer v0.1.0 na szerokim ekranie.*
+
+![GitHub Viewer na wąskim ekranie: te same listy ułożone w jednej kolumnie](../assets/github-viewer-mobile.png)
+*Zrzut ekranu: GitHub Viewer v0.1.0 na wąskim ekranie.*
 
 ## TagInfo Vector DB
 
