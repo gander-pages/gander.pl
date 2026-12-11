@@ -55,11 +55,8 @@ i wdrożony jako [Cloudflare Worker](https://developers.cloudflare.com/workers/)
 - tokeny niczego nie potrafią poza odczytem, więc ich wyciek nie jest katastrofalny i nic nimi nie da się zepsuć,
 - widać wyłącznie pull requesty, i to tylko ich tytuły.
 
-![GitHub Viewer na szerokim ekranie: panel boczny z repozytoriami i organizacjami oraz otwarte pull requesty pogrupowane według repozytoriów](../assets/github-viewer-desktop.png)
-*Zrzut ekranu: GitHub Viewer v0.1.0 na szerokim ekranie.*
-
-![GitHub Viewer na wąskim ekranie: te same listy ułożone w jednej kolumnie](../assets/github-viewer-mobile.png)
-*Zrzut ekranu: GitHub Viewer v0.1.0 na wąskim ekranie.*
+![GitHub Viewer: panel boczny z repozytoriami i organizacjami oraz otwarte pull requesty pogrupowane według repozytoriów](../assets/github-viewer.png)
+*Zrzut ekranu: GitHub Viewer v0.4.0.*
 
 ## TagInfo Vector DB
 
