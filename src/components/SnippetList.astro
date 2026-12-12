@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+
+// Snippets live in src/content/docs/snippets/<category>/<slug>.md; the folder is the category.
+const groups = new Map<string, { id: string; title: string; description?: string }[]>();
+for (const { id, data } of await getCollection('docs')) {
+	const [dir, category] = id.split('/');
+	if (dir !== 'snippets' || !category) continue;
+	groups.set(category, [...(groups.get(category) ?? []), { id, title: data.title, description: data.description }]);
+}
+---
+
+{
+	[...groups].sort(([a], [b]) => a.localeCompare(b)).map(([category, pages]) => (
+		<>
+			<h2 id={category}>{category}</h2>
+			<ul>
+				{pages.sort((a, b) => a.title.localeCompare(b.title)).map(({ id, title, description }) => (
+					<li>
+						<a href={`/${id}`}>{title}</a>: {description}
+					</li>
+				))}
+			</ul>
+		</>
+	))
+}
