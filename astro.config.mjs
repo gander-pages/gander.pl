@@ -141,6 +141,16 @@ export default defineConfig({
           ],
         },
         {
+          label: 'GitHub Snippets',
+          translations: { pl: 'Snippety GitHub' },
+          collapsed: true,
+          // Each folder under src/content/docs/snippets/ becomes a sub-group (one per category).
+          items: [
+            { label: 'Overview', translations: { pl: 'Przegląd' }, link: '/github-snippets' },
+            { autogenerate: { directory: 'snippets' } },
+          ],
+        },
+        {
           label: 'Notes',
           translations: { pl: 'Notatki' },
           collapsed: true,
