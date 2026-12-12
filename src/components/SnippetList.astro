@@ -1,11 +1,15 @@
 ---
 import { getCollection } from 'astro:content';
 
-// Snippets live in src/content/docs/snippets/<category>/<slug>.md; the folder is the category.
+// A prop, not Astro.locals.starlightRoute: same approach as ArchivedList.astro.
+const { locale } = Astro.props;
+const prefix = locale ? `${locale}/` : '';
+// Snippets live in src/content/docs/[<locale>/]snippets/<category>/<slug>.md; the folder is the category.
 const groups = new Map<string, { id: string; title: string; description?: string }[]>();
 for (const { id, data } of await getCollection('docs')) {
-	const [dir, category] = id.split('/');
-	if (dir !== 'snippets' || !category) continue;
+	if (!id.startsWith(`${prefix}snippets/`)) continue;
+	const category = id.slice(prefix.length).split('/')[1];
+	if (!category) continue;
 	groups.set(category, [...(groups.get(category) ?? []), { id, title: data.title, description: data.description }]);
 }
 ---
