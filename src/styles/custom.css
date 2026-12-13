@@ -124,3 +124,19 @@ a.sidebar-mine:lang(pl)::before {
 .sl-markdown-content img[src*='claude-hub-panel'] {
 	width: 20rem;
 }
+
+/* Embedded Suno player: full width, fixed height of the player card. */
+iframe.suno-player {
+	display: block;
+	width: 100%;
+	max-width: 40rem;
+	height: 9.5rem;
+	border: 0;
+	border-radius: 0.5rem;
+}
+
+/* The cover above a Suno player stays small; the player card carries the large artwork. */
+.sl-markdown-content p:has(+ iframe.suno-player) img {
+	max-width: 12rem;
+	border-radius: 0.5rem;
+}
