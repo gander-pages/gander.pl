@@ -134,9 +134,3 @@ iframe.suno-player {
 	border: 0;
 	border-radius: 0.5rem;
 }
-
-/* The cover above a Suno player stays small; the player card carries the large artwork. */
-.sl-markdown-content p:has(+ iframe.suno-player) img {
-	max-width: 12rem;
-	border-radius: 0.5rem;
-}
