@@ -10,7 +10,7 @@ To moje utwory, utworzone z pomocą AI w [Suno](https://suno.com/). Każdy może
 
 <iframe class="suno-player" src="https://suno.com/embed/2ddc1014-63f1-4bcc-851a-5ce4e1cd33e0" title="Koder na Krawędzi" loading="lazy" allow="autoplay" allowfullscreen></iframe>
 
-## Słowa, które nie istnieją
+## Utwory w stylu „Prisencolinensinainciusol”
 
 <iframe class="suno-player" src="https://suno.com/embed/6c4669c2-ad69-4d35-b892-2304d396e4c7" title="Flaxtron Blingvast" loading="lazy" allow="autoplay" allowfullscreen></iframe>
 
