@@ -14,6 +14,11 @@ The lyrics of this first track are in Polish.
 
 ## Words that do not exist
 
+<iframe class="suno-player" src="https://suno.com/embed/6c4669c2-ad69-4d35-b892-2304d396e4c7" title="Flaxtron Blingvast" loading="lazy" allow="autoplay" allowfullscreen></iframe>
+
+<iframe class="suno-player" src="https://suno.com/embed/aad5291f-d85f-4ab5-99b4-5b0724ff9fbc" title="Blamshift Bounce" loading="lazy" allow="autoplay" allowfullscreen></iframe>
+
+
 The next two tracks are my experiment. I wanted to make a song in the style of
 [Adriano Celentano singing "Prisencolinensinainciusol" on "Formula Due" in 1973](https://www.youtube.com/watch?v=fU-wH8SrFro).
 
@@ -23,7 +28,3 @@ The video is a performance of it in the Italian TV show "Formula Due", broadcast
 
 I got there in two steps. First I asked an AI for a list of words that do not exist but sound English. Then I used those words
 in Suno to create a song. The effect is these two tracks.
-
-<iframe class="suno-player" src="https://suno.com/embed/6c4669c2-ad69-4d35-b892-2304d396e4c7" title="Flaxtron Blingvast" loading="lazy" allow="autoplay" allowfullscreen></iframe>
-
-<iframe class="suno-player" src="https://suno.com/embed/aad5291f-d85f-4ab5-99b4-5b0724ff9fbc" title="Blamshift Bounce" loading="lazy" allow="autoplay" allowfullscreen></iframe>

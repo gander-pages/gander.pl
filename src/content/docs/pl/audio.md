@@ -12,6 +12,11 @@ To moje utwory, utworzone z pomocą AI w [Suno](https://suno.com/). Każdy może
 
 ## Słowa, które nie istnieją
 
+<iframe class="suno-player" src="https://suno.com/embed/6c4669c2-ad69-4d35-b892-2304d396e4c7" title="Flaxtron Blingvast" loading="lazy" allow="autoplay" allowfullscreen></iframe>
+
+<iframe class="suno-player" src="https://suno.com/embed/aad5291f-d85f-4ab5-99b4-5b0724ff9fbc" title="Blamshift Bounce" loading="lazy" allow="autoplay" allowfullscreen></iframe>
+
+
 Dwa kolejne utwory to mój eksperyment. Chciałem stworzyć utwór w stylu
 [Adriano Celentano śpiewającego „Prisencolinensinainciusol” w programie „Formula Due” w 1973 roku](https://www.youtube.com/watch?v=fU-wH8SrFro).
 
@@ -21,7 +26,3 @@ Nagranie z YouTube to wykonanie z włoskiego programu telewizyjnego „Formula D
 
 Do celu doszedłem w dwóch krokach. Najpierw poprosiłem AI o listę słów, które nie istnieją, ale brzmią angielsko. Potem w Suno
 utworzyłem utwór z ich użyciem. Efektem są te dwa utwory.
-
-<iframe class="suno-player" src="https://suno.com/embed/6c4669c2-ad69-4d35-b892-2304d396e4c7" title="Flaxtron Blingvast" loading="lazy" allow="autoplay" allowfullscreen></iframe>
-
-<iframe class="suno-player" src="https://suno.com/embed/aad5291f-d85f-4ab5-99b4-5b0724ff9fbc" title="Blamshift Bounce" loading="lazy" allow="autoplay" allowfullscreen></iframe>
