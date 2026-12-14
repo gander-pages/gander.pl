@@ -130,6 +130,7 @@ export default defineConfig({
           ],
         },
         { label: 'Recommended software', translations: { pl: 'Polecane oprogramowanie' }, link: '/software', attrs: { class: 'sidebar-software' } },
+        { label: 'Audio', link: '/audio' },
         {
           label: 'Articles',
           translations: { pl: 'Artykuły' },
