@@ -24,8 +24,10 @@ The video is a performance of it in the Italian TV show "Formula Due", broadcast
 I got there in two steps. First I asked an AI for a list of words that do not exist but sound English. Then I used those words
 in Suno to create a song. The effect is these two tracks.
 
----
-
-The lyrics of this track are in Polish.
+## A song for programmers
 
 <iframe class="suno-player" src="https://suno.com/embed/2ddc1014-63f1-4bcc-851a-5ce4e1cd33e0" title="Koder na Krawędzi" loading="lazy" allow="autoplay" allowfullscreen></iframe>
+
+The lyrics of this track are in Polish and are about a programmer's everyday life. Suno does not understand the nuances of
+that life, developer memes and the like, so the lyrics did not quite come out right. There is room to work on it. Maybe one
+day I will manage to create something that lets non-technical people feel how we programmers look at these developer matters.

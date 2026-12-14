@@ -24,6 +24,10 @@ Nagranie z YouTube to wykonanie z włoskiego programu telewizyjnego „Formula D
 Do celu doszedłem w dwóch krokach. Najpierw poprosiłem AI o listę słów, które nie istnieją, ale brzmią angielsko. Potem w Suno
 utworzyłem utwór z ich użyciem. Efektem są te dwa utwory.
 
----
+## Utwór dla programistów
 
 <iframe class="suno-player" src="https://suno.com/embed/2ddc1014-63f1-4bcc-851a-5ce4e1cd33e0" title="Koder na Krawędzi" loading="lazy" allow="autoplay" allowfullscreen></iframe>
+
+Tekst opowiada o codziennym życiu programisty. Suno nie rozumie niuansów tego życia, programistycznych memów i tym podobnych
+rzeczy, więc tekst nie do końca mu wyszedł. Jest tu przestrzeń do pracy. Może kiedyś uda mi się stworzyć coś, dzięki czemu
+osoby nietechniczne poczują, jak my, programiści, patrzymy na te sprawy deweloperskie.
