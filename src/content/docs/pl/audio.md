@@ -8,8 +8,6 @@ tags: [audio, muzyka, suno, ai, celentano, prisencolinensinainciusol]
 
 To moje utwory, utworzone z pomocą AI w [Suno](https://suno.com/). Każdy możesz odsłuchać tutaj, w osadzonym odtwarzaczu.
 
-<iframe class="suno-player" src="https://suno.com/embed/2ddc1014-63f1-4bcc-851a-5ce4e1cd33e0" title="Koder na Krawędzi" loading="lazy" allow="autoplay" allowfullscreen></iframe>
-
 ## Utwory w stylu „Prisencolinensinainciusol”
 
 <iframe class="suno-player" src="https://suno.com/embed/6c4669c2-ad69-4d35-b892-2304d396e4c7" title="Flaxtron Blingvast" loading="lazy" allow="autoplay" allowfullscreen></iframe>
@@ -25,3 +23,7 @@ Nagranie z YouTube to wykonanie z włoskiego programu telewizyjnego „Formula D
 
 Do celu doszedłem w dwóch krokach. Najpierw poprosiłem AI o listę słów, które nie istnieją, ale brzmią angielsko. Potem w Suno
 utworzyłem utwór z ich użyciem. Efektem są te dwa utwory.
+
+---
+
+<iframe class="suno-player" src="https://suno.com/embed/2ddc1014-63f1-4bcc-851a-5ce4e1cd33e0" title="Koder na Krawędzi" loading="lazy" allow="autoplay" allowfullscreen></iframe>

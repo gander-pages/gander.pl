@@ -8,10 +8,6 @@ tags: [audio, music, suno, ai, celentano, prisencolinensinainciusol]
 
 These are my tracks, created with AI in [Suno](https://suno.com/). You can listen to each of them here, in an embedded player.
 
-The lyrics of this first track are in Polish.
-
-<iframe class="suno-player" src="https://suno.com/embed/2ddc1014-63f1-4bcc-851a-5ce4e1cd33e0" title="Koder na Krawędzi" loading="lazy" allow="autoplay" allowfullscreen></iframe>
-
 ## Songs in the style of "Prisencolinensinainciusol"
 
 <iframe class="suno-player" src="https://suno.com/embed/6c4669c2-ad69-4d35-b892-2304d396e4c7" title="Flaxtron Blingvast" loading="lazy" allow="autoplay" allowfullscreen></iframe>
@@ -27,3 +23,9 @@ The video is a performance of it in the Italian TV show "Formula Due", broadcast
 
 I got there in two steps. First I asked an AI for a list of words that do not exist but sound English. Then I used those words
 in Suno to create a song. The effect is these two tracks.
+
+---
+
+The lyrics of this track are in Polish.
+
+<iframe class="suno-player" src="https://suno.com/embed/2ddc1014-63f1-4bcc-851a-5ce4e1cd33e0" title="Koder na Krawędzi" loading="lazy" allow="autoplay" allowfullscreen></iframe>
