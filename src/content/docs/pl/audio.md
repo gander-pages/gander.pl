@@ -16,8 +16,7 @@ To moje utwory, utworzone z pomocą AI w [Suno](https://suno.com/). Każdy może
 
 <iframe class="suno-player" src="https://suno.com/embed/aad5291f-d85f-4ab5-99b4-5b0724ff9fbc" title="Blamshift Bounce" loading="lazy" allow="autoplay" allowfullscreen></iframe>
 
-
-Dwa kolejne utwory to mój eksperyment. Chciałem stworzyć utwór w stylu
+Dwa powyższe utwory to mój eksperyment. Chciałem stworzyć utwór w stylu
 [Adriano Celentano śpiewającego „Prisencolinensinainciusol” w programie „Formula Due” w 1973 roku](https://www.youtube.com/watch?v=fU-wH8SrFro).
 
 „Prisencolinensinainciusol” to włoska piosenka z 1972 roku, wykonywana przez Celentano i jego żonę Claudię Mori. Jej tytuł

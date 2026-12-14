@@ -18,8 +18,7 @@ The lyrics of this first track are in Polish.
 
 <iframe class="suno-player" src="https://suno.com/embed/aad5291f-d85f-4ab5-99b4-5b0724ff9fbc" title="Blamshift Bounce" loading="lazy" allow="autoplay" allowfullscreen></iframe>
 
-
-The next two tracks are my experiment. I wanted to make a song in the style of
+The two tracks above are my experiment. I wanted to make a song in the style of
 [Adriano Celentano singing "Prisencolinensinainciusol" on "Formula Due" in 1973](https://www.youtube.com/watch?v=fU-wH8SrFro).
 
 "Prisencolinensinainciusol" is an Italian song from 1972, performed by Celentano and his wife Claudia Mori. Its title and
