@@ -50,13 +50,13 @@ async function handleNonceResponse(response, hostname) {
 
     let newHeaders = new Headers(response.headers);
     newHeaders.set('Reporting-Endpoints', `csp-endpoint="${REPORT_URL}"`)
-    newHeaders.set('Content-Security-Policy-Report-Only', `default-src 'self'; script-src 'self' 'unsafe-inline' 'nonce-${nonce}' 'strict-dynamic' 'wasm-unsafe-eval' http: https:; img-src 'self' data: https://raw.githubusercontent.com; frame-src https://suno.com; object-src 'none'; base-uri 'none'; connect-src 'self' https://medama.gander.tools/ https://gateway.umami.is/; style-src 'self' 'unsafe-inline' 'nonce-${nonce}'; style-src-attr 'unsafe-inline'; require-trusted-types-for 'script'; report-to csp-endpoint; report-uri ${REPORT_URL}`);
+    newHeaders.set('Content-Security-Policy-Report-Only', `default-src 'self'; script-src 'self' 'unsafe-inline' 'nonce-${nonce}' 'strict-dynamic' 'wasm-unsafe-eval' http: https:; img-src 'self' data: https://raw.githubusercontent.com; frame-src https://suno.com; object-src 'none'; base-uri 'none'; connect-src 'self' https://mws03-53341.wykr.es/ https://medama.gander.tools/ https://gateway.umami.is/; style-src 'self' 'unsafe-inline' 'nonce-${nonce}'; style-src-attr 'unsafe-inline'; require-trusted-types-for 'script'; report-to csp-endpoint; report-uri ${REPORT_URL}`);
 
     const rewriter = new HTMLRewriter();
 
-    // The Medama tracker has no domain filter, so previews and other hosts do not get it at all.
+    // The Medama tracker and the session recorder have no domain filter, so previews and other hosts do not get them at all.
     if (!OWN_HOSTS.has(hostname)) {
-        rewriter.on('script[src^="https://medama.gander.tools/"]', { element: (element) => element.remove() });
+        rewriter.on('script[src^="https://medama.gander.tools/"], script[src^="https://mws03-53341.wykr.es/"]', { element: (element) => element.remove() });
     }
 
     return rewriter
