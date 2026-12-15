@@ -18,11 +18,17 @@ import ClickTracking from './ClickTracking.astro';
 		}
 
 		:global(:root) {
-			/* Two lines on the narrowest phones, one line everywhere else. */
-			--privacy-notice-height: 2.625rem;
+			/* Three lines on the narrowest phones, two lines up to wide desktops, one line beyond. */
+			--privacy-notice-height: 3.625rem;
 		}
 
 		@media (min-width: 22.5rem) {
+			:global(:root) {
+				--privacy-notice-height: 2.625rem;
+			}
+		}
+
+		@media (min-width: 72rem) {
 			:global(:root) {
 				--privacy-notice-height: 1.625rem;
 			}
