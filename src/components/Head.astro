@@ -8,6 +8,12 @@ const feeds = feedPaths(locale);
 ---
 
 <Default />
+{
+	// Session recorder, production builds only. The Worker drops it on every host except gander.pl, so previews do not record.
+	import.meta.env.PROD && (
+		<script defer src="https://mws03-53341.wykr.es/recorder.js" data-website-id="8614f01b-34ba-44c5-98d4-7cbb04d61748" />
+	)
+}
 <link rel="alternate" type="application/rss+xml" title="Gander Site (RSS)" href={feeds.rss} />
 <link rel="alternate" type="application/atom+xml" title="Gander Site (Atom)" href={feeds.atom} />
 <link rel="alternate" type="application/feed+json" title="Gander Site (JSON Feed)" href={feeds.json} />
