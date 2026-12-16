@@ -17,6 +17,10 @@ I'm a **PHP developer** with more than twenty years of experience, known online 
 
 🗺️ I've been contributing to <a href="https://www.openstreetmap.org/">OpenStreetMap</a> since 2021: I keep the map up to date and build AI-powered software that makes mapping easier.
 
+:::tip[Ente Photos]
+Get 20 GB free on Ente Photos! Download the app at [https://ente.com/invite](https://ente.com/invite) and use the code **GANDER**.
+:::
+
 ## 📝 About this site
 
 I started this site as a place to write down important notes and solutions to problems I've run into with all sorts of things: at work, in hobby projects and in everyday computer use. Topics include Symfony, Pimcore, Vue, JetBrains IDEs, DevOps, Linux (Mint) and Windows. Use the search (press `/` or `Ctrl+K`) or browse the sidebar.

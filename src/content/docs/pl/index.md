@@ -17,6 +17,10 @@ Jestem **programistą PHP** z ponad dwudziestoletnim doświadczeniem, a w sieci 
 
 🗺️ Od 2021 roku współtworzę <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a>: aktualizuję mapę i buduję oprogramowanie oparte na AI, które ułatwia mapowanie.
 
+:::tip[Ente Photos]
+Otrzymaj 20 GB za darmo na Ente Photos! Pobierz aplikację na [https://ente.com/invite](https://ente.com/invite) i użyj kodu **GANDER**.
+:::
+
 ## 📝 O tej stronie
 
 Ta strona powstała jako miejsce, w którym spisuję istotne notatki i rozwiązania problemów, na które trafiłem z różnymi rzeczami: w pracy, w projektach hobbystycznych i przy codziennym korzystaniu z komputera. Znajdziesz tu m.in. Symfony, Pimcore, Vue, IDE JetBrains, DevOps, Linuksa (Mint) i Windows. Skorzystaj z wyszukiwarki (naciśnij `/` lub `Ctrl+K`) albo przeglądaj menu boczne.
