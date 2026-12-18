@@ -1,5 +1,5 @@
 ---
-lastUpdated: 2026-12-11T15:30:00+01:00
+lastUpdated: 2026-12-18T12:00:00+01:00
 title: ⚗️ Gander Labs
 description: "Projects in progress: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, GitHub Viewer, TagInfo Vector DB and Composer Audit Ignore."
 topic: misc
@@ -47,16 +47,17 @@ All-in-one management of every repository in every organization:
 
 ## GitHub Viewer
 
-A read-only view of the open pull requests across every organization, written from scratch (not a continuation of GitHub Dashboard)
-and deployed as a [Cloudflare Worker](https://developers.cloudflare.com/workers/).
+- **Every open pull request in one view**, from many personal accounts and organizations.
+- **Read-only tokens only**, one per owner, with support for `prefix-*` patterns.
+- **Quick triage:** counters for open, ready and stale pull requests, search, and filters for bots, drafts and archived repositories.
+- **Bulk actions:** open all visible pull requests or copy their links.
+- **Automatic background sync**, with pause and manual fetching for selected owners.
+- **Fault tolerant:** one failing owner does not block the rest, and gaps in the results are visible.
+- **Light and private:** a single [Cloudflare Worker](https://developers.cloudflare.com/workers/) and plain HTML/CSS/JS, behind
+  [Cloudflare Access](https://developers.cloudflare.com/cloudflare-one/policies/access/).
 
-- one [fine-grained personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
-  per organization, with only the read-only *Pull requests* permission,
-- the tokens can do nothing but read, so a leak is not catastrophic and nothing can be broken with them,
-- only pull requests are shown, and only their titles.
-
-![GitHub Viewer: a sidebar with repositories and organizations, and open pull requests grouped by repository](./assets/github-viewer.png)
-*Screenshot: GitHub Viewer v0.4.0.*
+![GitHub Viewer: a header with pull request counters, a sidebar with repositories and owners, and the open pull requests with filters](./assets/github-viewer.png)
+*Screenshot: GitHub Viewer v0.11.0.*
 
 ## TagInfo Vector DB
 

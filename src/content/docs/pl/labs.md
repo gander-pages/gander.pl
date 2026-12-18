@@ -1,5 +1,5 @@
 ---
-lastUpdated: 2026-12-11T15:30:00+01:00
+lastUpdated: 2026-12-18T12:00:00+01:00
 title: ⚗️ Gander Labs
 description: "Projekty w trakcie: Claude Hub, Claude Ping Pong, Surreal Locations, GitHub Dashboard, GitHub Viewer, TagInfo Vector DB i Composer Audit Ignore."
 topic: misc
@@ -47,16 +47,17 @@ Zarządzanie wszystkimi repozytoriami we wszystkich organizacjach w jednym miejs
 
 ## GitHub Viewer
 
-Widok tylko do odczytu otwartych pull requestów ze wszystkich organizacji, napisany od zera (to nie kontynuacja GitHub Dashboard)
-i wdrożony jako [Cloudflare Worker](https://developers.cloudflare.com/workers/).
+- **Wszystkie otwarte pull requesty w jednym widoku**, z wielu kont osobistych i organizacji.
+- **Tylko tokeny do odczytu**, po jednym na właściciela, z obsługą wzorców typu `prefix-*`.
+- **Szybka selekcja:** liczniki otwartych, gotowych i nieaktualnych pull requestów, wyszukiwarka oraz filtry botów, draftów i archiwów.
+- **Działania zbiorcze:** otwarcie wszystkich widocznych pull requestów albo skopiowanie ich linków.
+- **Automatyczna synchronizacja** w tle, z pauzą i ręcznym pobieraniem dla wybranych właścicieli.
+- **Odporność na błędy:** awaria jednego właściciela nie blokuje reszty, a braki w wynikach są widoczne.
+- **Lekka i prywatna:** jeden [Cloudflare Worker](https://developers.cloudflare.com/workers/) i czysty HTML/CSS/JS, z dostępem
+  chronionym przez [Cloudflare Access](https://developers.cloudflare.com/cloudflare-one/policies/access/).
 
-- jeden [fine-grained personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
-  na organizację, z samym uprawnieniem *Pull requests* tylko do odczytu,
-- tokeny niczego nie potrafią poza odczytem, więc ich wyciek nie jest katastrofalny i nic nimi nie da się zepsuć,
-- widać wyłącznie pull requesty, i to tylko ich tytuły.
-
-![GitHub Viewer: panel boczny z repozytoriami i organizacjami oraz otwarte pull requesty pogrupowane według repozytoriów](../assets/github-viewer.png)
-*Zrzut ekranu: GitHub Viewer v0.4.0.*
+![GitHub Viewer: nagłówek z licznikami pull requestów, panel boczny z repozytoriami i właścicielami oraz otwarte pull requesty z filtrami](../assets/github-viewer.png)
+*Zrzut ekranu: GitHub Viewer v0.11.0.*
 
 ## TagInfo Vector DB
 
