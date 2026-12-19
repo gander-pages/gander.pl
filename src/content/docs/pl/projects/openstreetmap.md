@@ -20,6 +20,7 @@ wartości i presetów oraz propozycje poprawek.
 
 Serwer MCP, który pozwala agentom AI wykonywać zapytania Overpass QL do OpenStreetMap i zwraca surową odpowiedź
 lub GeoJSON.
+Możesz połączyć się z publicznym serwerem pod adresem `https://osm-overpass-mcp.gander.tools/mcp`, bez instalacji.
 [Więcej na openstreetmap.gander.pl](https://openstreetmap.gander.pl/pl/projects/osm-overpass-mcp/) ·
 [Kod źródłowy](https://github.com/gander-mcp/osm-overpass-mcp)
 
