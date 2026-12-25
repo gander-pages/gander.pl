@@ -22,8 +22,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "build:shallow": "if [ \"$(git rev-parse --is-shallow-repository)\" = \"true\" ]; then git fetch --unshallow; fi && npm run build",
-    "deploy:prod": "npm run build:shallow && cf-wrangler build && cf deploy --prebuilt",
-    "deploy:preview": "npm run build:shallow && CLOUDFLARE_PREVIEW_BUILD=true cf-wrangler build && cf previews deploy --prebuilt"
+    "deploy:prod": "cf-wrangler build && cf deploy --prebuilt",
+    "deploy:preview": "CLOUDFLARE_PREVIEW_BUILD=true cf-wrangler build && cf previews deploy --prebuilt"
   },
   "type": "module"
 }
